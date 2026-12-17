@@ -56,6 +56,7 @@ class CaptureService : Service() {
     private var startLearned = false
     @Volatile private var force = false
     @Volatile private var learnReq = false
+    private var oddCount = 0
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -105,6 +106,19 @@ class CaptureService : Service() {
             mainLoop()
         }
         return START_NOT_STICKY
+    }
+
+    /** هل التغيّر بين قراءتين منطقي؟ (نقلة أو نقلتان على الأكثر) */
+    private fun plausible(prev: String, cur: String): Boolean {
+        var changed = 0
+        var pp = 0
+        var cp = 0
+        for (i in 0 until 64) {
+            if (prev[i] != cur[i]) changed++
+            if (prev[i] != '.') pp++
+            if (cur[i] != '.') cp++
+        }
+        return cp <= pp && pp - cp <= 2 && changed <= 8
     }
 
     private fun resetGame() {
@@ -160,7 +174,7 @@ class CaptureService : Service() {
             val img = rec.scan(fr) ?: continue
 
             // لون الأسفل تلقائياً (يتغير مع كل لعبة جديدة)
-            if (!orientLocked) {
+            if (!orientLocked && (lastBoard == null || isStart)) {
                 val m = rec.bottomMargin(img)
                 if (abs(m) >= 4 && (m < 0) != bottomBlack) {
                     bottomBlack = m < 0
@@ -179,6 +193,22 @@ class CaptureService : Service() {
             }
 
             val prev = lastBoard
+            var resync = false
+            if (prev != null && !forced && p != Fen.START && !plausible(prev, p)) {
+                // الاتصال انقطع/ظهرت نافذة/اهتزت الرقعة: نحتفظ بالحالة السابقة وننتظر
+                ui.setMove(null)
+                if (++oddCount < 4) {
+                    ui.setStatus("الرقعة غير واضحة (انقطاع اتصال أو نافذة)… أنتظر")
+                    continue
+                }
+                resync = true
+            }
+            oddCount = 0
+            if (resync) {
+                lastBoard = p
+                ui.setStatus("أعدت مزامنة الرقعة. سأقترح بعد نقلة الخصم (أو اضغط «حلّل الآن»).")
+                continue
+            }
             side = when {
                 forced -> my
                 p == Fen.START -> 'w'
@@ -221,7 +251,11 @@ class CaptureService : Service() {
             }
             ui.setStatus("أفكّر…")
             val res = engine.best(fen, 1000)
-            if (res == null) { ui.setStatus("تعذّر الحصول على نقلة"); continue }
+            if (res == null) {
+                ui.setMove(null)
+                ui.setStatus("لا توجد نقلة: انتهت المباراة (مات أو تعادل)")
+                continue
+            }
             val mv = res.move
             val pc = p[(mv[1] - '1') * 8 + (mv[0] - 'a')]
             ui.setMove(mv, pieceEn(pc))
@@ -260,7 +294,6 @@ class CaptureService : Service() {
         val s = d[2].coerceAtMost(minOf(w - x, h - y))
         rect = intArrayOf(x, y, s)
         badCount = 0
-        resetGame()
         ui.setAutoRect(x.toFloat(), y.toFloat(), s.toFloat())
         return rect
     }
