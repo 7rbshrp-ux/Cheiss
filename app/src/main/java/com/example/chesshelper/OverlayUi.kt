@@ -4,6 +4,7 @@ import android.content.Context
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
+import android.graphics.Path
 import android.graphics.PixelFormat
 import android.graphics.RectF
 import android.graphics.Typeface
@@ -360,6 +361,11 @@ class BoardOverlay(ctx: Context) : View(ctx) {
         color = Color.WHITE; textSize = 20f * d; typeface = Typeface.DEFAULT_BOLD
     }
 
+    private val arrow = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        style = Paint.Style.STROKE; color = 0xE600E676.toInt(); strokeCap = Paint.Cap.ROUND
+    }
+    private val arrowFill = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = 0xE600E676.toInt() }
+
     private var mode = 0 // 0 لا شيء، 1 سحب، 2 تغيير حجم
     private var lx = 0f
     private var ly = 0f
@@ -392,37 +398,31 @@ class BoardOverlay(ctx: Context) : View(ctx) {
             c.drawCircle(rect.right, rect.bottom, 28f, handle)
             return
         }
-        // إطار سماوي خارج حدود الرقعة (لا يدخل في صورة القراءة)
-        val h = frame.strokeWidth / 2f
-        c.drawRect(rect.left - h, rect.top - h, rect.right + h, rect.bottom + h, frame)
-
         val m = move
         if (m == null || m.length < 4) return
         val a = squareRect(m[0] - 'a', m[1] - '1')
         val b = squareRect(m[2] - 'a', m[3] - '1')
         val s = rect.width() / 8f
-        mark(c, a, s)
-        mark(c, b, s)
 
-        // صندوق «NEXT MOVE» فوق الرقعة (أو تحتها) متصل بخط بالقطعة
-        val text = (if (piece.isEmpty()) "" else piece + "  ") + m.substring(0, 2) + " \u2192 " + m.substring(2, 4)
-        val w = max(big.measureText(text), small.measureText("NEXT MOVE")) + 28f * d
-        val hgt = 58f * d
-        var bx = rect.centerX() - w / 2f
-        bx = bx.coerceIn(8f * d, width - w - 8f * d)
-        val above = rect.top > hgt + 40f * d
-        val by = if (above) rect.top - hgt - 22f * d else rect.bottom + 22f * d
-        val box = RectF(bx, by, bx + w, by + hgt)
-        val sx = a.centerX()
-        val sy = a.centerY()
-        val ex = sx.coerceIn(box.left + 12f * d, box.right - 12f * d)
-        val ey = if (above) box.bottom else box.top
-        c.drawLine(ex, ey, sx, sy, link)
-        c.drawCircle(sx, sy, 5f * d, Paint(Paint.ANTI_ALIAS_FLAG).apply { color = CYAN })
-        c.drawRoundRect(box, 10f * d, 10f * d, boxFill)
-        c.drawRoundRect(box, 10f * d, 10f * d, boxEdge)
-        c.drawText("NEXT MOVE", box.left + 14f * d, box.top + 20f * d, small)
-        c.drawText(text, box.left + 14f * d, box.top + 46f * d, big)
+        // سهم أخضر فقط، من مربع القطعة إلى المربع الهدف
+        val x1 = a.centerX()
+        val y1 = a.centerY()
+        val x2 = b.centerX()
+        val y2 = b.centerY()
+        val len = hypot(x2 - x1, y2 - y1)
+        if (len < 1f) return
+        val ux = (x2 - x1) / len
+        val uy = (y2 - y1) / len
+        val head = s * 0.42f
+        val w = s * 0.13f
+        arrow.strokeWidth = w
+        c.drawLine(x1, y1, x2 - ux * head * 0.8f, y2 - uy * head * 0.8f, arrow)
+        val path = Path()
+        path.moveTo(x2, y2)
+        path.lineTo(x2 - ux * head + (-uy) * head * 0.55f, y2 - uy * head + ux * head * 0.55f)
+        path.lineTo(x2 - ux * head - (-uy) * head * 0.55f, y2 - uy * head - ux * head * 0.55f)
+        path.close()
+        c.drawPath(path, arrowFill)
     }
 
     override fun onTouchEvent(e: MotionEvent): Boolean {
