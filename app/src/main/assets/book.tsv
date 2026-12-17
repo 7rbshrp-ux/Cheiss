@@ -1,0 +1,1024 @@
+RNBQKBNRPPPPPPPP................................pppppppprnbqkbnr	w	e2e4:72,d2d4:29,c2c4:5,g1f3:4,f2f4:1,b2b3:1	
+RNBQKBNRPPPP.PPP............P...................pppppppprnbqkbnr	b	e7e5:34,c7c5:18,e7e6:6,c7c6:5,d7d5:2,g8f6:2,d7d6:2,g7g6:2	King's Pawn Game
+RNBQKBNRPPPP.PPP............P.......p...........pppp.ppprnbqkbnr	w	g1f3:23,b1c3:3,f2f4:3,f1c4:2,d2d4:2	Open Game
+RNBQKBNRPPP.PPPP...........P....................pppppppprnbqkbnr	b	g8f6:17,d7d5:8,f7f5:3	Queen's Pawn Game
+RNBQKBNRPPP.PPPP...........P.......p............ppp.pppprnbqkbnr	w	c2c4:6,g1f3:2	Queen's Gambit
+RNBQKBNRPPPP.PPP............P.....p.............pp.ppppprnbqkbnr	w	g1f3:13,b1c3:2,c2c3:1,d2d4:1	Sicilian Defense
+RNBQKB.RPPPP.PPP.....N......P.......p...........pppp.ppprnbqkbnr	b	b8c6:18,g8f6:2,d7d6:2	King's Knight Opening
+RNBQKB.RPPPP.PPP.....N......P.......p.....n.....pppp.pppr.bqkbnr	w	f1b5:6,f1c4:4,d2d4:3,b1c3:3,c2c3:2	Ruy Lopez
+RNBQKB.RPPP..PPP.....N.....PP.......p.....n.....pppp.pppr.bqkbnr	b	e5d4:3	Scotch Game
+RNBQKB.RPPP..PPP.....N.....pP.............n.....pppp.pppr.bqkbnr	w	f3d4:3	Scotch Game
+R.BQKB.RPPPP.PPP..N..N......P.......p.....n.....pppp.pppr.bqkbnr	b	g8f6:3	Four Knights Game
+RNBQKBNRPPP..PPP...........PP.......p...........pppp.ppprnbqkbnr	b	e5d4:2	Danish Gambit
+RNBQKBNRPPP..PPP...........pP...................pppp.ppprnbqkbnr	w	c2c3:2	Danish Gambit
+RNBQK..RPPPP.PPP.....N......P....B..p.....n.....pppp.pppr.bqkbnr	b	a7a6:4,g8f6:1	Ruy Lopez
+RNBQK..RPPPP.PPP.....N......P....B..p...p.n......ppp.pppr.bqkbnr	w	b5a4:3,b5c6:1	Ruy Lopez: Closed
+RNBQK..RPPPP.PPP.....N..B...P.......p...p.n......ppp.pppr.bqkbnr	b	g8f6:3	Ruy Lopez: Closed
+RNBQK..RPPPP.PPP.....N..B...P.......p...p.n..n...ppp.pppr.bqkb.r	w	e1g1:3	Ruy Lopez: Closed
+RNBQ.RK.PPPP.PPP.....N..B...P.......p...p.n..n...ppp.pppr.bqkb.r	b	f8e7:2,f6e4:1	Ruy Lopez: Closed
+RNBQ.RK.PPPP.PPP.....N..B...P.......p...p.n..n...pppbpppr.bqk..r	w	f1e1:2	Ruy Lopez: Closed
+RNBQR.K.PPPP.PPP.....N..B...P.......p...p.n..n...pppbpppr.bqk..r	b	b7b5:2	Ruy Lopez: Closed
+RNBQR.K.PPPP.PPP.....N..B...P....p..p...p.n..n....ppbpppr.bqk..r	w	a4b3:2	Ruy Lopez: Closed
+RNBQR.K.PPPP.PPP.B...N......P....p..p...p.n..n....ppbpppr.bqk..r	b	d7d6:1,e8g8:1	Ruy Lopez: Closed
+RNBQR.K.PPPP.PPP.B...N......P....p..p...p.np.n....p.bpppr.bqk..r	w	c2c3:1	Ruy Lopez: Closed
+RNBQR.K.PP.P.PPP.BP..N......P....p..p...p.np.n....p.bpppr.bqk..r	b	e8g8:1	Ruy Lopez: Closed
+RNBQR.K.PP.P.PPP.BP..N......P....p..p...p.np.n....p.bpppr.bq.rk.	w	h2h3:1	Ruy Lopez: Closed
+RNBQR.K.PP.P.PP..BP..N.P....P....p..p...p.np.n....p.bpppr.bq.rk.	b	c6b8:1	Ruy Lopez: Closed
+RNBQR.K.PP.P.PP..BP..N.P....P....p..p...p..p.n....p.bppprnbq.rk.	w	d2d4:1	Ruy Lopez: Closed
+RNBQR.K.PP...PP..BP..N.P...PP....p..p...p..p.n....p.bppprnbq.rk.	b	b8d7:1	Ruy Lopez: Closed
+RNBQR.K.PPPP.PPP.B...N......P....p..p...p.n..n....ppbpppr.bq.rk.	w	c2c3:1	Ruy Lopez: Marshall Attack
+RNBQR.K.PP.P.PPP.BP..N......P....p..p...p.n..n....ppbpppr.bq.rk.	b	d7d5:1	Ruy Lopez: Marshall Attack
+RNBQR.K.PP.P.PPP.BP..N......P....p.pp...p.n..n....p.bpppr.bq.rk.	w	e4d5:1	Ruy Lopez: Marshall Attack
+RNBQR.K.PP.P.PPP.BP..N...........p.Pp...p.n..n....p.bpppr.bq.rk.	b	f6d5:1	Ruy Lopez: Marshall Attack
+RNBQR.K.PP.P.PPP.BP..N...........p.np...p.n.......p.bpppr.bq.rk.	w	f3e5:1	Ruy Lopez: Marshall Attack
+RNBQR.K.PP.P.PPP.BP..............p.nN...p.n.......p.bpppr.bq.rk.	b	c6e5:1	Ruy Lopez: Marshall Attack
+RNBQR.K.PP.P.PPP.BP..............p.nn...p.........p.bpppr.bq.rk.	w	e1e5:1	Ruy Lopez: Marshall Attack
+RNBQ..K.PP.P.PPP.BP..............p.nR...p.........p.bpppr.bq.rk.	b	c7c6:1	Ruy Lopez: Marshall Attack
+RNBQK..RPPPP.PPP.....N......P....B..p.....n..n..pppp.pppr.bqkb.r	w	e1g1:1	Ruy Lopez: Berlin Defense
+RNBQ.RK.PPPP.PPP.....N......P....B..p.....n..n..pppp.pppr.bqkb.r	b	f6e4:1	Ruy Lopez: Berlin Defense
+RNBQ.RK.PPPP.PPP.....N......n....B..p.....n.....pppp.pppr.bqkb.r	w	d2d4:1	Ruy Lopez: Berlin Defense
+RNBQ.RK.PPP..PPP.....N.....Pn....B..p.....n.....pppp.pppr.bqkb.r	b	e4d6:1	Ruy Lopez: Berlin Defense
+RNBQ.RK.PPP..PPP.....N.....P.....B..p.....nn....pppp.pppr.bqkb.r	w	b5c6:1	Ruy Lopez: Berlin Defense
+RNBQ.RK.PPP..PPP.....N.....P........p.....Bn....pppp.pppr.bqkb.r	b	d7c6:1	Ruy Lopez: Berlin Defense
+RNBQ.RK.PPP..PPP.....N.....P........p.....pn....ppp..pppr.bqkb.r	w	d4e5:1	Ruy Lopez: Berlin Defense
+RNBQ.RK.PPP..PPP.....N..............P.....pn....ppp..pppr.bqkb.r	b	d6f5:1	Ruy Lopez: Berlin Defense
+RNBQ.RK.PPP..PPP.....N..............Pn....p.....ppp..pppr.bqkb.r	w	d1d8:1	Ruy Lopez: Berlin Defense
+RNB..RK.PPP..PPP.....N..............Pn....p.....ppp..pppr.bQkb.r	b	e8d8:1	Ruy Lopez: Berlin Defense
+RNBQK..RPPPP.PPP.....N......P.......p...p.B......ppp.pppr.bqkbnr	b	d7c6:1	Ruy Lopez: Exchange Variation
+RNBQK..RPPPP.PPP.....N......P.......p...p.p......pp..pppr.bqkbnr	w	e1g1:1	Ruy Lopez: Exchange Variation
+RNBQ.RK.PPPP.PPP.....N......P.......p...p.p......pp..pppr.bqkbnr	b	f7f6:1	Ruy Lopez: Exchange Variation
+RNBQ.RK.PPPP.PPP.....N......P.......p...p.p..p...pp...ppr.bqkbnr	w	d2d4:1	Ruy Lopez: Exchange Variation
+RNBQ.RK.PPP..PPP.....N.....PP.......p...p.p..p...pp...ppr.bqkbnr	b	e5d4:1	Ruy Lopez: Exchange Variation
+RNBQ.RK.PPP..PPP.....N.....pP...........p.p..p...pp...ppr.bqkbnr	w	f3d4:1	Ruy Lopez: Exchange Variation
+RNBQ.RK.PPP..PPP...........NP...........p.p..p...pp...ppr.bqkbnr	b	c6c5:1	Ruy Lopez: Exchange Variation
+RNBQ.RK.PPP..PPP...........NP.....p.....p....p...pp...ppr.bqkbnr	w	d4b3:1	Ruy Lopez: Exchange Variation
+RNBQ.RK.PPP..PPP.N..........P.....p.....p....p...pp...ppr.bqkbnr	b	d8d1:1	Ruy Lopez: Exchange Variation
+RNBq.RK.PPP..PPP.N..........P.....p.....p....p...pp...ppr.b.kbnr	w	f1d1:1	Ruy Lopez: Exchange Variation
+RNBQ.RK.PPPP.PPP.....N..B...n.......p...p.n......ppp.pppr.bqkb.r	w	d2d4:1	Ruy Lopez: Open Variation
+RNBQ.RK.PPP..PPP.....N..B..Pn.......p...p.n......ppp.pppr.bqkb.r	b	b7b5:1	Ruy Lopez: Open Variation
+RNBQ.RK.PPP..PPP.....N..B..Pn....p..p...p.n.......pp.pppr.bqkb.r	w	a4b3:1	Ruy Lopez: Open Variation
+RNBQ.RK.PPP..PPP.B...N.....Pn....p..p...p.n.......pp.pppr.bqkb.r	b	d7d5:1	Ruy Lopez: Open Variation
+RNBQ.RK.PPP..PPP.B...N.....Pn....p.pp...p.n.......p..pppr.bqkb.r	w	d4e5:1	Ruy Lopez: Open Variation
+RNBQ.RK.PPP..PPP.B...N......n....p.pP...p.n.......p..pppr.bqkb.r	b	c8e6:1	Ruy Lopez: Open Variation
+RNBQ.RK.PPP..PPP.B...N......n....p.pP...p.n.b.....p..pppr..qkb.r	w	b1d2:1	Ruy Lopez: Open Variation
+R.BQ.RK.PPPN.PPP.B...N......n....p.pP...p.n.b.....p..pppr..qkb.r	b	e4c5:1	Ruy Lopez: Open Variation
+R.BQ.RK.PPPN.PPP.B...N...........pnpP...p.n.b.....p..pppr..qkb.r	w	c2c3:1	Ruy Lopez: Open Variation
+R.BQ.RK.PP.N.PPP.BP..N...........pnpP...p.n.b.....p..pppr..qkb.r	b	d5d4:1	Ruy Lopez: Open Variation
+RNBQK..RPPPP.PPP.....N....B.P.......p.....n.....pppp.pppr.bqkbnr	b	f8c5:2,g8f6:1	Italian Game
+RNBQK..RPPPP.PPP.....N....B.P.....b.p.....n.....pppp.pppr.bqk.nr	w	c2c3:1,b2b4:1	Italian Game: Giuoco Piano
+RNBQK..RPP.P.PPP..P..N....B.P.....b.p.....n.....pppp.pppr.bqk.nr	b	g8f6:1	Italian Game: Giuoco Piano
+RNBQK..RPP.P.PPP..P..N....B.P.....b.p.....n..n..pppp.pppr.bqk..r	w	d2d3:1	Italian Game: Giuoco Piano
+RNBQK..RPP...PPP..PP.N....B.P.....b.p.....n..n..pppp.pppr.bqk..r	b	d7d6:1	Italian Game: Giuoco Piano
+RNBQK..RPP...PPP..PP.N....B.P.....b.p.....np.n..ppp..pppr.bqk..r	w	e1g1:1	Italian Game: Giuoco Piano
+RNBQ.RK.PP...PPP..PP.N....B.P.....b.p.....np.n..ppp..pppr.bqk..r	b	e8g8:1	Italian Game: Giuoco Piano
+RNBQ.RK.PP...PPP..PP.N....B.P.....b.p.....np.n..ppp..pppr.bq.rk.	w	f1e1:1	Italian Game: Giuoco Piano
+RNBQR.K.PP...PPP..PP.N....B.P.....b.p.....np.n..ppp..pppr.bq.rk.	b	a7a6:1	Italian Game: Giuoco Piano
+RNBQR.K.PP...PPP..PP.N....B.P.....b.p...p.np.n...pp..pppr.bq.rk.	w	c4b3:1	Italian Game: Giuoco Piano
+RNBQR.K.PP...PPP.BPP.N......P.....b.p...p.np.n...pp..pppr.bq.rk.	b	c5a7:1	Italian Game: Giuoco Piano
+RNBQK..RPPPP.PPP.....N....B.P.......p.....n..n..pppp.pppr.bqkb.r	w	f3g5:1	Italian Game: Two Knights Defense
+RNBQK..RPPPP.PPP..........B.P.......p.N...n..n..pppp.pppr.bqkb.r	b	d7d5:1	Italian Game: Two Knights Defense
+RNBQK..RPPPP.PPP..........B.P......pp.N...n..n..ppp..pppr.bqkb.r	w	e4d5:1	Italian Game: Two Knights Defense
+RNBQK..RPPPP.PPP..........B........Pp.N...n..n..ppp..pppr.bqkb.r	b	c6a5:1	Italian Game: Two Knights Defense
+RNBQK..RPPPP.PPP..........B.....n..Pp.N......n..ppp..pppr.bqkb.r	w	c4b5:1	Italian Game: Two Knights Defense
+RNBQK..RPPPP.PPP................nB.Pp.N......n..ppp..pppr.bqkb.r	b	c7c6:1	Italian Game: Two Knights Defense
+RNBQK..RPPPP.PPP................nB.Pp.N...p..n..pp...pppr.bqkb.r	w	d5c6:1	Italian Game: Two Knights Defense
+RNBQK..RPPPP.PPP................nB..p.N...P..n..pp...pppr.bqkb.r	b	b7c6:1	Italian Game: Two Knights Defense
+RNBQK..RPPPP.PPP................nB..p.N...p..n..p....pppr.bqkb.r	w	b5e2:1	Italian Game: Two Knights Defense
+RNBQK..RPPPPBPPP................n...p.N...p..n..p....pppr.bqkb.r	b	h7h6:1	Italian Game: Two Knights Defense
+RNBQK..RPPPPBPPP................n...p.N...p..n.pp....pp.r.bqkb.r	w	g5f3:1	Italian Game: Two Knights Defense
+RNBQK..RPPPPBPPP.....N..........n...p.....p..n.pp....pp.r.bqkb.r	b	e5e4:1	Italian Game: Two Knights Defense
+RNBQK..RPPPPBPPP.....N......p...n.........p..n.pp....pp.r.bqkb.r	w	f3e5:1	Italian Game: Two Knights Defense
+RNBQK..RPPPPBPPP............p...n...N.....p..n.pp....pp.r.bqkb.r	b	f8d6:1	Italian Game: Two Knights Defense
+RNBQK..RP.PP.PPP.....N...PB.P.....b.p.....n.....pppp.pppr.bqk.nr	b	c5b4:1	Italian Game: Evans Gambit
+RNBQK..RP.PP.PPP.....N...bB.P.......p.....n.....pppp.pppr.bqk.nr	w	c2c3:1	Italian Game: Evans Gambit
+RNBQK..RP..P.PPP..P..N...bB.P.......p.....n.....pppp.pppr.bqk.nr	b	b4a5:1	Italian Game: Evans Gambit
+RNBQK..RP..P.PPP..P..N....B.P...b...p.....n.....pppp.pppr.bqk.nr	w	d2d4:1	Italian Game: Evans Gambit
+RNBQK..RP....PPP..P..N....BPP...b...p.....n.....pppp.pppr.bqk.nr	b	e5d4:1	Italian Game: Evans Gambit
+RNBQK..RP....PPP..P..N....BpP...b.........n.....pppp.pppr.bqk.nr	w	e1g1:1	Italian Game: Evans Gambit
+RNBQ.RK.P....PPP..P..N....BpP...b.........n.....pppp.pppr.bqk.nr	b	d7d6:1	Italian Game: Evans Gambit
+RNBQ.RK.P....PPP..P..N....BpP...b.........np....ppp..pppr.bqk.nr	w	c3d4:1	Italian Game: Evans Gambit
+RNBQ.RK.P....PPP.....N....BPP...b.........np....ppp..pppr.bqk.nr	b	a5b6:1	Italian Game: Evans Gambit
+RNBQKB.RPPP..PPP...........NP.............n.....pppp.pppr.bqkbnr	b	g8f6:1,f8c5:1	Scotch Game
+RNBQKB.RPPP..PPP...........NP.............n..n..pppp.pppr.bqkb.r	w	d4c6:1	Scotch Game: Classical
+RNBQKB.RPPP..PPP............P.............N..n..pppp.pppr.bqkb.r	b	b7c6:1	Scotch Game: Classical
+RNBQKB.RPPP..PPP............P.............p..n..p.pp.pppr.bqkb.r	w	e4e5:1	Scotch Game: Classical
+RNBQKB.RPPP..PPP....................P.....p..n..p.pp.pppr.bqkb.r	b	d8e7:1	Scotch Game: Classical
+RNBQKB.RPPP..PPP....................P.....p..n..p.ppqpppr.b.kb.r	w	d1e2:1	Scotch Game: Classical
+RNB.KB.RPPP.QPPP....................P.....p..n..p.ppqpppr.b.kb.r	b	f6d5:1	Scotch Game: Classical
+RNB.KB.RPPP.QPPP...................nP.....p.....p.ppqpppr.b.kb.r	w	c2c4:1	Scotch Game: Classical
+RNB.KB.RPP..QPPP..........P........nP.....p.....p.ppqpppr.b.kb.r	b	c8a6:1	Scotch Game: Classical
+RNBQKB.RPPP..PPP...........NP.....b.......n.....pppp.pppr.bqk.nr	w	c1e3:1	Scotch Game: Bc5
+RN.QKB.RPPP..PPP....B......NP.....b.......n.....pppp.pppr.bqk.nr	b	d8f6:1	Scotch Game: Bc5
+RN.QKB.RPPP..PPP....B......NP.....b.......n..q..pppp.pppr.b.k.nr	w	c2c3:1	Scotch Game: Bc5
+RN.QKB.RPP...PPP..P.B......NP.....b.......n..q..pppp.pppr.b.k.nr	b	g8e7:1	Scotch Game: Bc5
+RN.QKB.RPP...PPP..P.B......NP.....b.......n..q..ppppnpppr.b.k..r	w	f1c4:1	Scotch Game: Bc5
+RN.QK..RPP...PPP..P.B.....BNP.....b.......n..q..ppppnpppr.b.k..r	b	e8g8:1	Scotch Game: Bc5
+R.BQKB.RPPPP.PPP..N..N......P.......p.....n..n..pppp.pppr.bqkb.r	w	f1b5:1,d2d4:1	Four Knights Game
+R.BQK..RPPPP.PPP..N..N......P....B..p.....n..n..pppp.pppr.bqkb.r	b	f8b4:1	Four Knights Game: Spanish
+R.BQK..RPPPP.PPP..N..N...b..P....B..p.....n..n..pppp.pppr.bqk..r	w	e1g1:1	Four Knights Game: Spanish
+R.BQ.RK.PPPP.PPP..N..N...b..P....B..p.....n..n..pppp.pppr.bqk..r	b	e8g8:1	Four Knights Game: Spanish
+R.BQ.RK.PPPP.PPP..N..N...b..P....B..p.....n..n..pppp.pppr.bq.rk.	w	d2d3:1	Four Knights Game: Spanish
+R.BQ.RK.PPP..PPP..NP.N...b..P....B..p.....n..n..pppp.pppr.bq.rk.	b	d7d6:1	Four Knights Game: Spanish
+R.BQ.RK.PPP..PPP..NP.N...b..P....B..p.....np.n..ppp..pppr.bq.rk.	w	c1g5:1	Four Knights Game: Spanish
+R..Q.RK.PPP..PPP..NP.N...b..P....B..p.B...np.n..ppp..pppr.bq.rk.	b	b4c3:1	Four Knights Game: Spanish
+R..Q.RK.PPP..PPP..bP.N......P....B..p.B...np.n..ppp..pppr.bq.rk.	w	b2c3:1	Four Knights Game: Spanish
+R..Q.RK.P.P..PPP..PP.N......P....B..p.B...np.n..ppp..pppr.bq.rk.	b	d8e7:1	Four Knights Game: Spanish
+R.BQKB.RPPP..PPP..N..N.....PP.......p.....n..n..pppp.pppr.bqkb.r	b	e5d4:1	Four Knights Game: Scotch
+R.BQKB.RPPP..PPP..N..N.....pP.............n..n..pppp.pppr.bqkb.r	w	f3d4:1	Four Knights Game: Scotch
+R.BQKB.RPPP..PPP..N........NP.............n..n..pppp.pppr.bqkb.r	b	f8b4:1	Four Knights Game: Scotch
+R.BQKB.RPPP..PPP..N......b.NP.............n..n..pppp.pppr.bqk..r	w	d4c6:1	Four Knights Game: Scotch
+R.BQKB.RPPP..PPP..N......b..P.............N..n..pppp.pppr.bqk..r	b	b7c6:1	Four Knights Game: Scotch
+R.BQKB.RPPP..PPP..N......b..P.............p..n..p.pp.pppr.bqk..r	w	f1d3:1	Four Knights Game: Scotch
+R.BQK..RPPP..PPP..NB.....b..P.............p..n..p.pp.pppr.bqk..r	b	d7d5:1	Four Knights Game: Scotch
+R.BQK..RPPP..PPP..NB.....b..P......p......p..n..p.p..pppr.bqk..r	w	e4d5:1	Four Knights Game: Scotch
+R.BQK..RPPP..PPP..NB.....b.........P......p..n..p.p..pppr.bqk..r	b	c6d5:1	Four Knights Game: Scotch
+R.BQK..RPPP..PPP..NB.....b.........p.........n..p.p..pppr.bqk..r	w	e1g1:1	Four Knights Game: Scotch
+R.BQ.RK.PPP..PPP..NB.....b.........p.........n..p.p..pppr.bqk..r	b	e8g8:1	Four Knights Game: Scotch
+RNBQKB.RPPPP.PPP.....N......P.......p........n..pppp.ppprnbqkb.r	w	f3e5:1	Petrov's Defense
+RNBQKB.RPPPP.PPP............P.......N........n..pppp.ppprnbqkb.r	b	d7d6:1	Petrov's Defense: Classical
+RNBQKB.RPPPP.PPP............P.......N......p.n..ppp..ppprnbqkb.r	w	e5f3:1	Petrov's Defense: Classical
+RNBQKB.RPPPP.PPP.....N......P..............p.n..ppp..ppprnbqkb.r	b	f6e4:1	Petrov's Defense: Classical
+RNBQKB.RPPPP.PPP.....N......n..............p....ppp..ppprnbqkb.r	w	d2d4:1	Petrov's Defense: Classical
+RNBQKB.RPPP..PPP.....N.....Pn..............p....ppp..ppprnbqkb.r	b	d6d5:1	Petrov's Defense: Classical
+RNBQKB.RPPP..PPP.....N.....Pn......p............ppp..ppprnbqkb.r	w	f1d3:1	Petrov's Defense: Classical
+RNBQK..RPPP..PPP...B.N.....Pn......p............ppp..ppprnbqkb.r	b	b8c6:1	Petrov's Defense: Classical
+RNBQK..RPPP..PPP...B.N.....Pn......p......n.....ppp..pppr.bqkb.r	w	e1g1:1	Petrov's Defense: Classical
+RNBQ.RK.PPP..PPP...B.N.....Pn......p......n.....ppp..pppr.bqkb.r	b	f8e7:1	Petrov's Defense: Classical
+RNBQ.RK.PPP..PPP...B.N.....Pn......p......n.....ppp.bpppr.bqk..r	w	c2c4:1	Petrov's Defense: Classical
+RNBQ.RK.PP...PPP...B.N....PPn......p......n.....ppp.bpppr.bqk..r	b	c6b4:1	Petrov's Defense: Classical
+RNBQ.RK.PP...PPP...B.N...nPPn......p............ppp.bpppr.bqk..r	w	d3e2:1	Petrov's Defense: Classical
+RNBQ.RK.PP..BPPP.....N...nPPn......p............ppp.bpppr.bqk..r	b	e8g8:1	Petrov's Defense: Classical
+RNBQ.RK.PP..BPPP.....N...nPPn......p............ppp.bpppr.bq.rk.	w	b1c3:1	Petrov's Defense: Classical
+R.BQ.RK.PP..BPPP..N..N...nPPn......p............ppp.bpppr.bq.rk.	b	c8f5:1	Petrov's Defense: Classical
+RNBQKB.RPPPP.PPP.....N......P.......p......p....ppp..ppprnbqkbnr	w	d2d4:1	Philidor Defense
+RNBQKB.RPPP..PPP.....N.....PP.......p......p....ppp..ppprnbqkbnr	b	g8f6:1	Philidor Defense: Hanham
+RNBQKB.RPPP..PPP.....N.....PP.......p......p.n..ppp..ppprnbqkb.r	w	b1c3:1	Philidor Defense: Hanham
+R.BQKB.RPPP..PPP..N..N.....PP.......p......p.n..ppp..ppprnbqkb.r	b	b8d7:1	Philidor Defense: Hanham
+R.BQKB.RPPP..PPP..N..N.....PP.......p......p.n..pppn.pppr.bqkb.r	w	f1c4:1	Philidor Defense: Hanham
+R.BQK..RPPP..PPP..N..N....BPP.......p......p.n..pppn.pppr.bqkb.r	b	f8e7:1	Philidor Defense: Hanham
+R.BQK..RPPP..PPP..N..N....BPP.......p......p.n..pppnbpppr.bqk..r	w	e1g1:1	Philidor Defense: Hanham
+R.BQ.RK.PPP..PPP..N..N....BPP.......p......p.n..pppnbpppr.bqk..r	b	e8g8:1	Philidor Defense: Hanham
+R.BQ.RK.PPP..PPP..N..N....BPP.......p......p.n..pppnbpppr.bq.rk.	w	d1e2:1	Philidor Defense: Hanham
+R.B..RK.PPP.QPPP..N..N....BPP.......p......p.n..pppnbpppr.bq.rk.	b	c7c6:1	Philidor Defense: Hanham
+R.B..RK.PPP.QPPP..N..N....BPP.......p.....pp.n..pp.nbpppr.bq.rk.	w	a2a4:1	Philidor Defense: Hanham
+R.B..RK..PP.QPPP..N..N..P.BPP.......p.....pp.n..pp.nbpppr.bq.rk.	b	e5d4:1	Philidor Defense: Hanham
+R.B..RK..PP.QPPP..N..N..P.BpP.............pp.n..pp.nbpppr.bq.rk.	w	f3d4:1	Philidor Defense: Hanham
+R.B..RK..PP.QPPP..N.....P.BNP.............pp.n..pp.nbpppr.bq.rk.	b	f8e8:1	Philidor Defense: Hanham
+RNBQKB.RPP.P.PPP..P..N......P.......p.....n.....pppp.pppr.bqkbnr	b	g8f6:1	Ponziani Opening
+RNBQKB.RPP.P.PPP..P..N......P.......p.....n..n..pppp.pppr.bqkb.r	w	d2d4:1	Ponziani Opening: Main Line
+RNBQKB.RPP...PPP..P..N.....PP.......p.....n..n..pppp.pppr.bqkb.r	b	f6e4:1	Ponziani Opening: Main Line
+RNBQKB.RPP...PPP..P..N.....Pn.......p.....n.....pppp.pppr.bqkb.r	w	d4d5:1	Ponziani Opening: Main Line
+RNBQKB.RPP...PPP..P..N......n......Pp.....n.....pppp.pppr.bqkb.r	b	c6e7:1	Ponziani Opening: Main Line
+RNBQKB.RPP...PPP..P..N......n......Pp...........ppppnpppr.bqkb.r	w	f3e5:1	Ponziani Opening: Main Line
+RNBQKB.RPP...PPP..P.........n......PN...........ppppnpppr.bqkb.r	b	e7g6:1	Ponziani Opening: Main Line
+RNBQKB.RPP...PPP..P.........n......PN.........n.pppp.pppr.bqkb.r	w	d1d4:1	Ponziani Opening: Main Line
+RNB.KB.RPP...PPP..P........Qn......PN.........n.pppp.pppr.bqkb.r	b	g6e5:1	Ponziani Opening: Main Line
+RNB.KB.RPP...PPP..P........Qn......Pn...........pppp.pppr.bqkb.r	w	d4e5:1	Ponziani Opening: Main Line
+R.BQKBNRPPPP.PPP..N.........P.......p...........pppp.ppprnbqkbnr	b	g8f6:2	Vienna Game
+R.BQKBNRPPPP.PPP..N.........P.......p........n..pppp.ppprnbqkb.r	w	f2f4:1,f1c4:1	Vienna Game: Gambit
+R.BQKBNRPPPP..PP..N.........PP......p........n..pppp.ppprnbqkb.r	b	d7d5:1	Vienna Game: Gambit
+R.BQKBNRPPPP..PP..N.........PP.....pp........n..ppp..ppprnbqkb.r	w	f4e5:1	Vienna Game: Gambit
+R.BQKBNRPPPP..PP..N.........P......pP........n..ppp..ppprnbqkb.r	b	f6e4:1	Vienna Game: Gambit
+R.BQKBNRPPPP..PP..N.........n......pP...........ppp..ppprnbqkb.r	w	g1f3:1	Vienna Game: Gambit
+R.BQKB.RPPPP..PP..N..N......n......pP...........ppp..ppprnbqkb.r	b	f8e7:1	Vienna Game: Gambit
+R.BQKB.RPPPP..PP..N..N......n......pP...........ppp.bppprnbqk..r	w	d2d4:1	Vienna Game: Gambit
+R.BQKB.RPPP...PP..N..N.....Pn......pP...........ppp.bppprnbqk..r	b	e8g8:1	Vienna Game: Gambit
+R.BQKB.RPPP...PP..N..N.....Pn......pP...........ppp.bppprnbq.rk.	w	f1d3:1	Vienna Game: Gambit
+R.BQK..RPPP...PP..NB.N.....Pn......pP...........ppp.bppprnbq.rk.	b	f7f5:1	Vienna Game: Gambit
+R.BQK.NRPPPP.PPP..N.......B.P.......p........n..pppp.ppprnbqkb.r	b	f6e4:1	Vienna Game: Falkbeer
+R.BQK.NRPPPP.PPP..N.......B.n.......p...........pppp.ppprnbqkb.r	w	d1h5:1	Vienna Game: Falkbeer
+R.B.K.NRPPPP.PPP..N.......B.n.......p..Q........pppp.ppprnbqkb.r	b	e4d6:1	Vienna Game: Falkbeer
+R.B.K.NRPPPP.PPP..N.......B.........p..Q...n....pppp.ppprnbqkb.r	w	c4b3:1	Vienna Game: Falkbeer
+R.B.K.NRPPPP.PPP.BN.................p..Q...n....pppp.ppprnbqkb.r	b	b8c6:1	Vienna Game: Falkbeer
+R.B.K.NRPPPP.PPP.BN.................p..Q..nn....pppp.pppr.bqkb.r	w	c3b5:1	Vienna Game: Falkbeer
+R.B.K.NRPPPP.PPP.B...............N..p..Q..nn....pppp.pppr.bqkb.r	b	g7g6:1	Vienna Game: Falkbeer
+R.B.K.NRPPPP.PPP.B...............N..p..Q..nn..p.pppp.p.pr.bqkb.r	w	h5f3:1	Vienna Game: Falkbeer
+R.B.K.NRPPPP.PPP.B...Q...........N..p.....nn..p.pppp.p.pr.bqkb.r	b	f7f5:1	Vienna Game: Falkbeer
+R.B.K.NRPPPP.PPP.B...Q...........N..pp....nn..p.pppp...pr.bqkb.r	w	f3d5:1	Vienna Game: Falkbeer
+R.B.K.NRPPPP.PPP.B...............N.Qpp....nn..p.pppp...pr.bqkb.r	b	d8e7:1	Vienna Game: Falkbeer
+RNBQKBNRPPPP..PP............PP......p...........pppp.ppprnbqkbnr	b	e5f4:1,f8c5:1	King's Gambit
+RNBQKBNRPPPP..PP............Pp..................pppp.ppprnbqkbnr	w	g1f3:1	King's Gambit Accepted
+RNBQKB.RPPPP..PP.....N......Pp..................pppp.ppprnbqkbnr	b	g7g5:1	King's Gambit Accepted
+RNBQKB.RPPPP..PP.....N......Pp........p.........pppp.p.prnbqkbnr	w	h2h4:1	King's Gambit Accepted
+RNBQKB.RPPPP..P......N......Pp.P......p.........pppp.p.prnbqkbnr	b	g5g4:1	King's Gambit Accepted
+RNBQKB.RPPPP..P......N......PppP................pppp.p.prnbqkbnr	w	f3e5:1	King's Gambit Accepted
+RNBQKB.RPPPP..P.............PppP....N...........pppp.p.prnbqkbnr	b	g8f6:1	King's Gambit Accepted
+RNBQKB.RPPPP..P.............PppP....N........n..pppp.p.prnbqkb.r	w	f1c4:1	King's Gambit Accepted
+RNBQK..RPPPP..P...........B.PppP....N........n..pppp.p.prnbqkb.r	b	d7d5:1	King's Gambit Accepted
+RNBQK..RPPPP..P...........B.PppP...pN........n..ppp..p.prnbqkb.r	w	e4d5:1	King's Gambit Accepted
+RNBQK..RPPPP..P...........B..ppP...PN........n..ppp..p.prnbqkb.r	b	f8d6:1	King's Gambit Accepted
+RNBQKBNRPPPP..PP............PP....b.p...........pppp.ppprnbqk.nr	w	g1f3:1	King's Gambit Declined
+RNBQKB.RPPPP..PP.....N......PP....b.p...........pppp.ppprnbqk.nr	b	d7d6:1	King's Gambit Declined
+RNBQKB.RPPPP..PP.....N......PP....b.p......p....ppp..ppprnbqk.nr	w	c2c3:1	King's Gambit Declined
+RNBQKB.RPP.P..PP..P..N......PP....b.p......p....ppp..ppprnbqk.nr	b	g8f6:1	King's Gambit Declined
+RNBQKB.RPP.P..PP..P..N......PP....b.p......p.n..ppp..ppprnbqk..r	w	d2d4:1	King's Gambit Declined
+RNBQKB.RPP....PP..P..N.....PPP....b.p......p.n..ppp..ppprnbqk..r	b	e5d4:1	King's Gambit Declined
+RNBQKB.RPP....PP..P..N.....pPP....b........p.n..ppp..ppprnbqk..r	w	c3d4:1	King's Gambit Declined
+RNBQKB.RPP....PP.....N.....PPP....b........p.n..ppp..ppprnbqk..r	b	c5b6:1	King's Gambit Declined
+RNBQK.NRPPPP.PPP..........B.P.......p...........pppp.ppprnbqkbnr	b	g8f6:1	Bishop's Opening
+RNBQK.NRPPPP.PPP..........B.P.......p........n..pppp.ppprnbqkb.r	w	d2d3:1	Bishop's Opening: Berlin
+RNBQK.NRPPP..PPP...P......B.P.......p........n..pppp.ppprnbqkb.r	b	c7c6:1	Bishop's Opening: Berlin
+RNBQK.NRPPP..PPP...P......B.P.......p.....p..n..pp.p.ppprnbqkb.r	w	g1f3:1	Bishop's Opening: Berlin
+RNBQK..RPPP..PPP...P.N....B.P.......p.....p..n..pp.p.ppprnbqkb.r	b	d7d5:1	Bishop's Opening: Berlin
+RNBQK..RPPP..PPP...P.N....B.P......pp.....p..n..pp...ppprnbqkb.r	w	c4b3:1	Bishop's Opening: Berlin
+RNBQK..RPPP..PPP.B.P.N......P......pp.....p..n..pp...ppprnbqkb.r	b	f8d6:1	Bishop's Opening: Berlin
+RNBQK..RPPP..PPP.B.P.N......P......pp.....pb.n..pp...ppprnbqk..r	w	b1c3:1	Bishop's Opening: Berlin
+R.BQK..RPPP..PPP.BNP.N......P......pp.....pb.n..pp...ppprnbqk..r	b	e8g8:1	Bishop's Opening: Berlin
+R.BQK..RPPP..PPP.BNP.N......P......pp.....pb.n..pp...ppprnbq.rk.	w	e1g1:1	Bishop's Opening: Berlin
+R.BQ.RK.PPP..PPP.BNP.N......P......pp.....pb.n..pp...ppprnbq.rk.	b	b8d7:1	Bishop's Opening: Berlin
+RNBQKBNRPP...PPP..P........pP...................pppp.ppprnbqkbnr	b	d4c3:1	Danish Gambit
+RNBQKBNRPP...PPP..p.........P...................pppp.ppprnbqkbnr	w	f1c4:1	Danish Gambit Accepted
+RNBQK.NRPP...PPP..p.......B.P...................pppp.ppprnbqkbnr	b	c3b2:1	Danish Gambit Accepted
+RNBQK.NRPp...PPP..........B.P...................pppp.ppprnbqkbnr	w	c1b2:1	Danish Gambit Accepted
+RN.QK.NRPB...PPP..........B.P...................pppp.ppprnbqkbnr	b	d7d5:1	Danish Gambit Accepted
+RN.QK.NRPB...PPP..........B.P......p............ppp..ppprnbqkbnr	w	c4d5:1	Danish Gambit Accepted
+RN.QK.NRPB...PPP............P......B............ppp..ppprnbqkbnr	b	g8f6:1	Danish Gambit Accepted
+RN.QK.NRPB...PPP............P......B.........n..ppp..ppprnbqkb.r	w	d5f7:1	Danish Gambit Accepted
+RN.QK.NRPB...PPP............P................n..ppp..Bpprnbqkb.r	b	e8f7:1	Danish Gambit Accepted
+RN.QK.NRPB...PPP............P................n..ppp..kpprnbq.b.r	w	d1d4:1	Danish Gambit Accepted
+RN..K.NRPB...PPP...........QP................n..ppp..kpprnbq.b.r	b	f7g8:1	Danish Gambit Accepted
+RNBQKB.RPPPP.PPP.....N......P.....p.............pp.ppppprnbqkbnr	b	d7d6:6,b8c6:4,e7e6:2	Sicilian Defense: Open
+RNBQKB.RPPPP.PPP.....N......P.....p........p....pp..pppprnbqkbnr	w	d2d4:5,f1b5:1	Sicilian Defense: Najdorf
+RNBQKB.RPPP..PPP.....N.....PP.....p........p....pp..pppprnbqkbnr	b	c5d4:5	Sicilian Defense: Najdorf
+RNBQKB.RPPP..PPP.....N.....pP..............p....pp..pppprnbqkbnr	w	f3d4:5	Sicilian Defense: Najdorf
+RNBQKB.RPPP..PPP...........NP..............p....pp..pppprnbqkbnr	b	g8f6:5	Sicilian Defense: Najdorf
+RNBQKB.RPPP..PPP...........NP..............p.n..pp..pppprnbqkb.r	w	b1c3:5	Sicilian Defense: Najdorf
+R.BQKB.RPPP..PPP..N........NP..............p.n..pp..pppprnbqkb.r	b	a7a6:3,g7g6:1,e7e6:1	Sicilian Defense: Najdorf
+R.BQKB.RPPP..PPP..N........NP...........p..p.n...p..pppprnbqkb.r	w	c1e3:1,c1g5:1,f1e2:1	Sicilian Defense: Najdorf
+R..QKB.RPPP..PPP..N.B......NP...........p..p.n...p..pppprnbqkb.r	b	e7e5:1	Sicilian Defense: Najdorf
+R..QKB.RPPP..PPP..N.B......NP.......p...p..p.n...p...ppprnbqkb.r	w	d4b3:1	Sicilian Defense: Najdorf
+R..QKB.RPPP..PPP.NN.B.......P.......p...p..p.n...p...ppprnbqkb.r	b	c8e6:1	Sicilian Defense: Najdorf
+R..QKB.RPPP..PPP.NN.B.......P.......p...p..pbn...p...ppprn.qkb.r	w	f2f3:1	Sicilian Defense: Najdorf
+R..QKB.RPPP...PP.NN.BP......P.......p...p..pbn...p...ppprn.qkb.r	b	f8e7:1	Sicilian Defense: Najdorf
+R..QKB.RPPP...PP.NN.BP......P.......p...p..pbn...p..bppprn.qk..r	w	d1d2:1	Sicilian Defense: Najdorf
+R...KB.RPPPQ..PP.NN.BP......P.......p...p..pbn...p..bppprn.qk..r	b	e8g8:1	Sicilian Defense: Najdorf
+R...KB.RPPPQ..PP.NN.BP......P.......p...p..pbn...p..bppprn.q.rk.	w	e1c1:1	Sicilian Defense: Najdorf
+..KR.B.RPPPQ..PP.NN.BP......P.......p...p..pbn...p..bppprn.q.rk.	b	b8d7:1	Sicilian Defense: Najdorf
+R..QKB.RPPP..PPP..N........NP.........B.p..p.n...p..pppprnbqkb.r	b	e7e6:1	Sicilian Defense: Najdorf, Bg5
+R..QKB.RPPP..PPP..N........NP.........B.p..ppn...p...ppprnbqkb.r	w	f2f4:1	Sicilian Defense: Najdorf, Bg5
+R..QKB.RPPP...PP..N........NPP........B.p..ppn...p...ppprnbqkb.r	b	f8e7:1	Sicilian Defense: Najdorf, Bg5
+R..QKB.RPPP...PP..N........NPP........B.p..ppn...p..bppprnbqk..r	w	d1f3:1	Sicilian Defense: Najdorf, Bg5
+R...KB.RPPP...PP..N..Q.....NPP........B.p..ppn...p..bppprnbqk..r	b	d8c7:1	Sicilian Defense: Najdorf, Bg5
+R...KB.RPPP...PP..N..Q.....NPP........B.p..ppn...pq.bppprnb.k..r	w	e1c1:1	Sicilian Defense: Najdorf, Bg5
+..KR.B.RPPP...PP..N..Q.....NPP........B.p..ppn...pq.bppprnb.k..r	b	b8d7:1	Sicilian Defense: Najdorf, Bg5
+R.BQK..RPPP.BPPP..N........NP...........p..p.n...p..pppprnbqkb.r	b	e7e5:1	Sicilian Defense: Najdorf, Be2
+R.BQK..RPPP.BPPP..N........NP.......p...p..p.n...p...ppprnbqkb.r	w	d4b3:1	Sicilian Defense: Najdorf, Be2
+R.BQK..RPPP.BPPP.NN.........P.......p...p..p.n...p...ppprnbqkb.r	b	f8e7:1	Sicilian Defense: Najdorf, Be2
+R.BQK..RPPP.BPPP.NN.........P.......p...p..p.n...p..bppprnbqk..r	w	e1g1:1	Sicilian Defense: Najdorf, Be2
+R.BQ.RK.PPP.BPPP.NN.........P.......p...p..p.n...p..bppprnbqk..r	b	e8g8:1	Sicilian Defense: Najdorf, Be2
+R.BQ.RK.PPP.BPPP.NN.........P.......p...p..p.n...p..bppprnbq.rk.	w	c1e3:1	Sicilian Defense: Najdorf, Be2
+R..Q.RK.PPP.BPPP.NN.B.......P.......p...p..p.n...p..bppprnbq.rk.	b	c8e6:1	Sicilian Defense: Najdorf, Be2
+R.BQKB.RPPP..PPP..N........NP..............p.np.pp..pp.prnbqkb.r	w	c1e3:1	Sicilian Defense: Dragon
+R..QKB.RPPP..PPP..N.B......NP..............p.np.pp..pp.prnbqkb.r	b	f8g7:1	Sicilian Defense: Dragon
+R..QKB.RPPP..PPP..N.B......NP..............p.np.pp..ppbprnbqk..r	w	f2f3:1	Sicilian Defense: Dragon
+R..QKB.RPPP...PP..N.BP.....NP..............p.np.pp..ppbprnbqk..r	b	e8g8:1	Sicilian Defense: Dragon
+R..QKB.RPPP...PP..N.BP.....NP..............p.np.pp..ppbprnbq.rk.	w	d1d2:1	Sicilian Defense: Dragon
+R...KB.RPPPQ..PP..N.BP.....NP..............p.np.pp..ppbprnbq.rk.	b	b8c6:1	Sicilian Defense: Dragon
+R...KB.RPPPQ..PP..N.BP.....NP.............np.np.pp..ppbpr.bq.rk.	w	f1c4:1	Sicilian Defense: Dragon
+R...K..RPPPQ..PP..N.BP....BNP.............np.np.pp..ppbpr.bq.rk.	b	c8d7:1	Sicilian Defense: Dragon
+R...K..RPPPQ..PP..N.BP....BNP.............np.np.pp.bppbpr..q.rk.	w	e1c1:1	Sicilian Defense: Dragon
+..KR...RPPPQ..PP..N.BP....BNP.............np.np.pp.bppbpr..q.rk.	b	a8c8:1	Sicilian Defense: Dragon
+RNBQKB.RPPPP.PPP.....N......P.....p.......n.....pp.pppppr.bqkbnr	w	d2d4:3,f1b5:1	Sicilian Defense: Accelerated Dragon
+RNBQKB.RPPP..PPP.....N.....PP.....p.......n.....pp.pppppr.bqkbnr	b	c5d4:3	Sicilian Defense: Accelerated Dragon
+RNBQKB.RPPP..PPP.....N.....pP.............n.....pp.pppppr.bqkbnr	w	f3d4:3	Sicilian Defense: Accelerated Dragon
+RNBQKB.RPPP..PPP...........NP.............n.....pp.pppppr.bqkbnr	b	g8f6:2,g7g6:1	Sicilian Defense: Accelerated Dragon
+RNBQKB.RPPP..PPP...........NP.............n...p.pp.ppp.pr.bqkbnr	w	c2c4:1	Sicilian Defense: Accelerated Dragon
+RNBQKB.RPP...PPP..........PNP.............n...p.pp.ppp.pr.bqkbnr	b	f8g7:1	Sicilian Defense: Accelerated Dragon
+RNBQKB.RPP...PPP..........PNP.............n...p.pp.pppbpr.bqk.nr	w	c1e3:1	Sicilian Defense: Accelerated Dragon
+RN.QKB.RPP...PPP....B.....PNP.............n...p.pp.pppbpr.bqk.nr	b	g8f6:1	Sicilian Defense: Accelerated Dragon
+RN.QKB.RPP...PPP....B.....PNP.............n..np.pp.pppbpr.bqk..r	w	b1c3:1	Sicilian Defense: Accelerated Dragon
+R..QKB.RPP...PPP..N.B.....PNP.............n..np.pp.pppbpr.bqk..r	b	f6g4:1	Sicilian Defense: Accelerated Dragon
+R..QKB.RPP...PPP..N.B.....PNP.n...........n...p.pp.pppbpr.bqk..r	w	d1g4:1	Sicilian Defense: Accelerated Dragon
+R...KB.RPP...PPP..N.B.....PNP.Q...........n...p.pp.pppbpr.bqk..r	b	c6d4:1	Sicilian Defense: Accelerated Dragon
+R...KB.RPP...PPP..N.B.....PnP.Q...............p.pp.pppbpr.bqk..r	w	g4d1:1	Sicilian Defense: Accelerated Dragon
+R..QKB.RPP...PPP..N.B.....PnP.................p.pp.pppbpr.bqk..r	b	d4e6:1	Sicilian Defense: Accelerated Dragon
+R.BQKB.RPPP..PPP..N........NP..............ppn..pp...ppprnbqkb.r	w	f1e2:1	Sicilian Defense: Scheveningen
+R.BQK..RPPP.BPPP..N........NP..............ppn..pp...ppprnbqkb.r	b	a7a6:1	Sicilian Defense: Scheveningen
+R.BQK..RPPP.BPPP..N........NP...........p..ppn...p...ppprnbqkb.r	w	e1g1:1	Sicilian Defense: Scheveningen
+R.BQ.RK.PPP.BPPP..N........NP...........p..ppn...p...ppprnbqkb.r	b	d8c7:1	Sicilian Defense: Scheveningen
+R.BQ.RK.PPP.BPPP..N........NP...........p..ppn...pq..ppprnb.kb.r	w	f2f4:1	Sicilian Defense: Scheveningen
+R.BQ.RK.PPP.B.PP..N........NPP..........p..ppn...pq..ppprnb.kb.r	b	b8c6:1	Sicilian Defense: Scheveningen
+RNBQKB.RPPP..PPP...........NP.............n..n..pp.pppppr.bqkb.r	w	b1c3:2	Sicilian Defense: Sveshnikov
+R.BQKB.RPPP..PPP..N........NP.............n..n..pp.pppppr.bqkb.r	b	e7e5:1,d7d6:1	Sicilian Defense: Sveshnikov
+R.BQKB.RPPP..PPP..N........NP.......p.....n..n..pp.p.pppr.bqkb.r	w	d4b5:1	Sicilian Defense: Sveshnikov
+R.BQKB.RPPP..PPP..N.........P....N..p.....n..n..pp.p.pppr.bqkb.r	b	d7d6:1	Sicilian Defense: Sveshnikov
+R.BQKB.RPPP..PPP..N.........P....N..p.....np.n..pp...pppr.bqkb.r	w	c1g5:1	Sicilian Defense: Sveshnikov
+R..QKB.RPPP..PPP..N.........P....N..p.B...np.n..pp...pppr.bqkb.r	b	a7a6:1	Sicilian Defense: Sveshnikov
+R..QKB.RPPP..PPP..N.........P....N..p.B.p.np.n...p...pppr.bqkb.r	w	b5a3:1	Sicilian Defense: Sveshnikov
+R..QKB.RPPP..PPPN.N.........P.......p.B.p.np.n...p...pppr.bqkb.r	b	b7b5:1	Sicilian Defense: Sveshnikov
+R..QKB.RPPP..PPPN.N.........P....p..p.B.p.np.n.......pppr.bqkb.r	w	c3d5:1	Sicilian Defense: Sveshnikov
+R..QKB.RPPP..PPPN...........P....p.Np.B.p.np.n.......pppr.bqkb.r	b	f8e7:1	Sicilian Defense: Sveshnikov
+R..QKB.RPPP..PPPN...........P....p.Np.B.p.np.n......bpppr.bqk..r	w	g5f6:1	Sicilian Defense: Sveshnikov
+R..QKB.RPPP..PPPN...........P....p.Np...p.np.B......bpppr.bqk..r	b	e7f6:1	Sicilian Defense: Sveshnikov
+R..QKB.RPPP..PPPN...........P....p.Np...p.np.b.......pppr.bqk..r	w	c2c3:1	Sicilian Defense: Sveshnikov
+R..QKB.RPP...PPPN.P.........P....p.Np...p.np.b.......pppr.bqk..r	b	e8g8:1	Sicilian Defense: Sveshnikov
+R.BQKB.RPPP..PPP..N........NP.............np.n..pp..ppppr.bqkb.r	w	c1g5:1	Sicilian Defense: Classical
+R..QKB.RPPP..PPP..N........NP.........B...np.n..pp..ppppr.bqkb.r	b	e7e6:1	Sicilian Defense: Classical
+R..QKB.RPPP..PPP..N........NP.........B...nppn..pp...pppr.bqkb.r	w	d1d2:1	Sicilian Defense: Classical
+R...KB.RPPPQ.PPP..N........NP.........B...nppn..pp...pppr.bqkb.r	b	a7a6:1	Sicilian Defense: Classical
+R...KB.RPPPQ.PPP..N........NP.........B.p.nppn...p...pppr.bqkb.r	w	e1c1:1	Sicilian Defense: Classical
+..KR.B.RPPPQ.PPP..N........NP.........B.p.nppn...p...pppr.bqkb.r	b	c8d7:1	Sicilian Defense: Classical
+..KR.B.RPPPQ.PPP..N........NP.........B.p.nppn...p.b.pppr..qkb.r	w	f2f4:1	Sicilian Defense: Classical
+..KR.B.RPPPQ..PP..N........NPP........B.p.nppn...p.b.pppr..qkb.r	b	b7b5:1	Sicilian Defense: Classical
+RNBQKB.RPPPP.PPP.....N......P.....p.........p...pp.p.ppprnbqkbnr	w	d2d4:2	Sicilian Defense: Taimanov
+RNBQKB.RPPP..PPP.....N.....PP.....p.........p...pp.p.ppprnbqkbnr	b	c5d4:2	Sicilian Defense: Taimanov
+RNBQKB.RPPP..PPP.....N.....pP...............p...pp.p.ppprnbqkbnr	w	f3d4:2	Sicilian Defense: Taimanov
+RNBQKB.RPPP..PPP...........NP...............p...pp.p.ppprnbqkbnr	b	b8c6:1,a7a6:1	Sicilian Defense: Taimanov
+RNBQKB.RPPP..PPP...........NP.............n.p...pp.p.pppr.bqkbnr	w	b1c3:1	Sicilian Defense: Taimanov
+R.BQKB.RPPP..PPP..N........NP.............n.p...pp.p.pppr.bqkbnr	b	d8c7:1	Sicilian Defense: Taimanov
+R.BQKB.RPPP..PPP..N........NP.............n.p...ppqp.pppr.b.kbnr	w	c1e3:1	Sicilian Defense: Taimanov
+R..QKB.RPPP..PPP..N.B......NP.............n.p...ppqp.pppr.b.kbnr	b	a7a6:1	Sicilian Defense: Taimanov
+R..QKB.RPPP..PPP..N.B......NP...........p.n.p....pqp.pppr.b.kbnr	w	f1e2:1	Sicilian Defense: Taimanov
+R..QK..RPPP.BPPP..N.B......NP...........p.n.p....pqp.pppr.b.kbnr	b	g8f6:1	Sicilian Defense: Taimanov
+R..QK..RPPP.BPPP..N.B......NP...........p.n.pn...pqp.pppr.b.kb.r	w	e1g1:1	Sicilian Defense: Taimanov
+R..Q.RK.PPP.BPPP..N.B......NP...........p.n.pn...pqp.pppr.b.kb.r	b	f8b4:1	Sicilian Defense: Taimanov
+RNBQKB.RPPP..PPP...........NP...........p...p....p.p.ppprnbqkbnr	w	f1d3:1	Sicilian Defense: Kan
+RNBQK..RPPP..PPP...B.......NP...........p...p....p.p.ppprnbqkbnr	b	b8c6:1	Sicilian Defense: Kan
+RNBQK..RPPP..PPP...B.......NP...........p.n.p....p.p.pppr.bqkbnr	w	d4c6:1	Sicilian Defense: Kan
+RNBQK..RPPP..PPP...B........P...........p.N.p....p.p.pppr.bqkbnr	b	b7c6:1	Sicilian Defense: Kan
+RNBQK..RPPP..PPP...B........P...........p.p.p......p.pppr.bqkbnr	w	e1g1:1	Sicilian Defense: Kan
+RNBQ.RK.PPP..PPP...B........P...........p.p.p......p.pppr.bqkbnr	b	d7d5:1	Sicilian Defense: Kan
+RNBQ.RK.PPP..PPP...B........P......p....p.p.p........pppr.bqkbnr	w	c2c4:1	Sicilian Defense: Kan
+RNBQ.RK.PP...PPP...B......P.P......p....p.p.p........pppr.bqkbnr	b	g8f6:1	Sicilian Defense: Kan
+RNBQ.RK.PP...PPP...B......P.P......p....p.p.pn.......pppr.bqkb.r	w	b1c3:1	Sicilian Defense: Kan
+R.BQ.RK.PP...PPP..NB......P.P......p....p.p.pn.......pppr.bqkb.r	b	f8e7:1	Sicilian Defense: Kan
+RNBQKBNRPP.P.PPP..P.........P.....p.............pp.ppppprnbqkbnr	b	g8f6:1	Sicilian Defense: Alapin
+RNBQKBNRPP.P.PPP..P.........P.....p..........n..pp.ppppprnbqkb.r	w	e4e5:1	Sicilian Defense: Alapin
+RNBQKBNRPP.P.PPP..P...............p.P........n..pp.ppppprnbqkb.r	b	f6d5:1	Sicilian Defense: Alapin
+RNBQKBNRPP.P.PPP..P...............pnP...........pp.ppppprnbqkb.r	w	d2d4:1	Sicilian Defense: Alapin
+RNBQKBNRPP...PPP..P........P......pnP...........pp.ppppprnbqkb.r	b	c5d4:1	Sicilian Defense: Alapin
+RNBQKBNRPP...PPP..P........p.......nP...........pp.ppppprnbqkb.r	w	g1f3:1	Sicilian Defense: Alapin
+RNBQKB.RPP...PPP..P..N.....p.......nP...........pp.ppppprnbqkb.r	b	b8c6:1	Sicilian Defense: Alapin
+RNBQKB.RPP...PPP..P..N.....p.......nP.....n.....pp.pppppr.bqkb.r	w	c3d4:1	Sicilian Defense: Alapin
+RNBQKB.RPP...PPP.....N.....P.......nP.....n.....pp.pppppr.bqkb.r	b	d7d6:1	Sicilian Defense: Alapin
+RNBQKB.RPP...PPP.....N.....P.......nP.....np....pp..ppppr.bqkb.r	w	f1c4:1	Sicilian Defense: Alapin
+RNBQK..RPP...PPP.....N....BP.......nP.....np....pp..ppppr.bqkb.r	b	d5b6:1	Sicilian Defense: Alapin
+RNBQK..RPP...PPP.....N....BP........P....nnp....pp..ppppr.bqkb.r	w	c4b5:1	Sicilian Defense: Alapin
+RNBQK..RPP...PPP.....N.....P.....B..P....nnp....pp..ppppr.bqkb.r	b	d6e5:1	Sicilian Defense: Alapin
+RNBQK..RPP...PPP.....N.....P.....B..p....nn.....pp..ppppr.bqkb.r	w	f3e5:1	Sicilian Defense: Alapin
+RNBQK..RPP...PPP...........P.....B..N....nn.....pp..ppppr.bqkb.r	b	c8d7:1	Sicilian Defense: Alapin
+R.BQKBNRPPPP.PPP..N.........P.....p.............pp.ppppprnbqkbnr	b	b8c6:2	Sicilian Defense: Closed
+R.BQKBNRPPPP.PPP..N.........P.....p.......n.....pp.pppppr.bqkbnr	w	g2g3:1,f2f4:1	Sicilian Defense: Closed
+R.BQKBNRPPPP.P.P..N...P.....P.....p.......n.....pp.pppppr.bqkbnr	b	g7g6:1	Sicilian Defense: Closed
+R.BQKBNRPPPP.P.P..N...P.....P.....p.......n...p.pp.ppp.pr.bqkbnr	w	f1g2:1	Sicilian Defense: Closed
+R.BQK.NRPPPP.PBP..N...P.....P.....p.......n...p.pp.ppp.pr.bqkbnr	b	f8g7:1	Sicilian Defense: Closed
+R.BQK.NRPPPP.PBP..N...P.....P.....p.......n...p.pp.pppbpr.bqk.nr	w	d2d3:1	Sicilian Defense: Closed
+R.BQK.NRPPP..PBP..NP..P.....P.....p.......n...p.pp.pppbpr.bqk.nr	b	d7d6:1	Sicilian Defense: Closed
+R.BQK.NRPPP..PBP..NP..P.....P.....p.......np..p.pp..ppbpr.bqk.nr	w	c1e3:1	Sicilian Defense: Closed
+R..QK.NRPPP..PBP..NPB.P.....P.....p.......np..p.pp..ppbpr.bqk.nr	b	g8f6:1	Sicilian Defense: Closed
+R..QK.NRPPP..PBP..NPB.P.....P.....p.......np.np.pp..ppbpr.bqk..r	w	d1d2:1	Sicilian Defense: Closed
+R...K.NRPPPQ.PBP..NPB.P.....P.....p.......np.np.pp..ppbpr.bqk..r	b	e8g8:1	Sicilian Defense: Closed
+RNBQKBNRPPP..PPP...........PP.....p.............pp.ppppprnbqkbnr	b	c5d4:1	Sicilian Defense: Smith-Morra Gambit
+RNBQKBNRPPP..PPP...........pP...................pp.ppppprnbqkbnr	w	c2c3:1	Sicilian Defense: Smith-Morra Gambit
+RNBQKBNRPP...PPP..P........pP...................pp.ppppprnbqkbnr	b	d4c3:1	Sicilian Defense: Smith-Morra Gambit
+RNBQKBNRPP...PPP..p.........P...................pp.ppppprnbqkbnr	w	b1c3:1	Sicilian Defense: Smith-Morra Gambit
+R.BQKBNRPP...PPP..N.........P...................pp.ppppprnbqkbnr	b	b8c6:1	Sicilian Defense: Smith-Morra Gambit
+R.BQKBNRPP...PPP..N.........P.............n.....pp.pppppr.bqkbnr	w	g1f3:1	Sicilian Defense: Smith-Morra Gambit
+R.BQKB.RPP...PPP..N..N......P.............n.....pp.pppppr.bqkbnr	b	d7d6:1	Sicilian Defense: Smith-Morra Gambit
+R.BQKB.RPP...PPP..N..N......P.............np....pp..ppppr.bqkbnr	w	f1c4:1	Sicilian Defense: Smith-Morra Gambit
+R.BQK..RPP...PPP..N..N....B.P.............np....pp..ppppr.bqkbnr	b	e7e6:1	Sicilian Defense: Smith-Morra Gambit
+R.BQK..RPP...PPP..N..N....B.P.............npp...pp...pppr.bqkbnr	w	e1g1:1	Sicilian Defense: Smith-Morra Gambit
+R.BQ.RK.PP...PPP..N..N....B.P.............npp...pp...pppr.bqkbnr	b	g8f6:1	Sicilian Defense: Smith-Morra Gambit
+R.BQ.RK.PP...PPP..N..N....B.P.............nppn..pp...pppr.bqkb.r	w	d1e2:1	Sicilian Defense: Smith-Morra Gambit
+R.B..RK.PP..QPPP..N..N....B.P.............nppn..pp...pppr.bqkb.r	b	f8e7:1	Sicilian Defense: Smith-Morra Gambit
+R.B..RK.PP..QPPP..N..N....B.P.............nppn..pp..bpppr.bqk..r	w	f1d1:1	Sicilian Defense: Smith-Morra Gambit
+R.BR..K.PP..QPPP..N..N....B.P.............nppn..pp..bpppr.bqk..r	b	e6e5:1	Sicilian Defense: Smith-Morra Gambit
+R.BQKBNRPPPP..PP..N.........PP....p.......n.....pp.pppppr.bqkbnr	b	g7g6:1	Sicilian Defense: Grand Prix Attack
+R.BQKBNRPPPP..PP..N.........PP....p.......n...p.pp.ppp.pr.bqkbnr	w	g1f3:1	Sicilian Defense: Grand Prix Attack
+R.BQKB.RPPPP..PP..N..N......PP....p.......n...p.pp.ppp.pr.bqkbnr	b	f8g7:1	Sicilian Defense: Grand Prix Attack
+R.BQKB.RPPPP..PP..N..N......PP....p.......n...p.pp.pppbpr.bqk.nr	w	f1c4:1	Sicilian Defense: Grand Prix Attack
+R.BQK..RPPPP..PP..N..N....B.PP....p.......n...p.pp.pppbpr.bqk.nr	b	e7e6:1	Sicilian Defense: Grand Prix Attack
+R.BQK..RPPPP..PP..N..N....B.PP....p.......n.p.p.pp.p.pbpr.bqk.nr	w	f4f5:1	Sicilian Defense: Grand Prix Attack
+R.BQK..RPPPP..PP..N..N....B.P.....p..P....n.p.p.pp.p.pbpr.bqk.nr	b	g8e7:1	Sicilian Defense: Grand Prix Attack
+RNBQK..RPPPP.PPP.....N......P....Bp.......n.....pp.pppppr.bqkbnr	b	g7g6:1	Sicilian Defense: Rossolimo
+RNBQK..RPPPP.PPP.....N......P....Bp.......n...p.pp.ppp.pr.bqkbnr	w	b5c6:1	Sicilian Defense: Rossolimo
+RNBQK..RPPPP.PPP.....N......P.....p.......B...p.pp.ppp.pr.bqkbnr	b	d7c6:1	Sicilian Defense: Rossolimo
+RNBQK..RPPPP.PPP.....N......P.....p.......p...p.pp..pp.pr.bqkbnr	w	d2d3:1	Sicilian Defense: Rossolimo
+RNBQK..RPPP..PPP...P.N......P.....p.......p...p.pp..pp.pr.bqkbnr	b	f8g7:1	Sicilian Defense: Rossolimo
+RNBQK..RPPP..PPP...P.N......P.....p.......p...p.pp..ppbpr.bqk.nr	w	h2h3:1	Sicilian Defense: Rossolimo
+RNBQK..RPPP..PP....P.N.P....P.....p.......p...p.pp..ppbpr.bqk.nr	b	g8f6:1	Sicilian Defense: Rossolimo
+RNBQK..RPPP..PP....P.N.P....P.....p.......p..np.pp..ppbpr.bqk..r	w	b1c3:1	Sicilian Defense: Rossolimo
+R.BQK..RPPP..PP...NP.N.P....P.....p.......p..np.pp..ppbpr.bqk..r	b	e8g8:1	Sicilian Defense: Rossolimo
+RNBQK..RPPPP.PPP.....N......P....Bp........p....pp..pppprnbqkbnr	b	c8d7:1	Sicilian Defense: Moscow
+RNBQK..RPPPP.PPP.....N......P....Bp........p....pp.bpppprn.qkbnr	w	b5d7:1	Sicilian Defense: Moscow
+RNBQK..RPPPP.PPP.....N......P.....p........p....pp.Bpppprn.qkbnr	b	d8d7:1	Sicilian Defense: Moscow
+RNBQK..RPPPP.PPP.....N......P.....p........p....pp.qpppprn..kbnr	w	c2c4:1	Sicilian Defense: Moscow
+RNBQK..RPP.P.PPP.....N....P.P.....p........p....pp.qpppprn..kbnr	b	b8c6:1	Sicilian Defense: Moscow
+RNBQK..RPP.P.PPP.....N....P.P.....p.......np....pp.qppppr...kbnr	w	b1c3:1	Sicilian Defense: Moscow
+R.BQK..RPP.P.PPP..N..N....P.P.....p.......np....pp.qppppr...kbnr	b	g8f6:1	Sicilian Defense: Moscow
+R.BQK..RPP.P.PPP..N..N....P.P.....p.......np.n..pp.qppppr...kb.r	w	d2d4:1	Sicilian Defense: Moscow
+R.BQK..RPP...PPP..N..N....PPP.....p.......np.n..pp.qppppr...kb.r	b	c5d4:1	Sicilian Defense: Moscow
+R.BQK..RPP...PPP..N..N....PpP.............np.n..pp.qppppr...kb.r	w	f3d4:1	Sicilian Defense: Moscow
+R.BQK..RPP...PPP..N.......PNP.............np.n..pp.qppppr...kb.r	b	g7g6:1	Sicilian Defense: Moscow
+RNBQKBNRPPPP.PPP............P...............p...pppp.ppprnbqkbnr	w	d2d4:5	French Defense
+RNBQKBNRPPP..PPP...........PP...............p...pppp.ppprnbqkbnr	b	d7d5:5	French Defense: Advance
+RNBQKBNRPPP..PPP...........PP......p........p...ppp..ppprnbqkbnr	w	b1c3:2,e4e5:1,b1d2:1,e4d5:1	French Defense: Advance
+RNBQKBNRPPP..PPP...........P.......pP.......p...ppp..ppprnbqkbnr	b	c7c5:1	French Defense: Advance
+RNBQKBNRPPP..PPP...........P......ppP.......p...pp...ppprnbqkbnr	w	c2c3:1	French Defense: Advance
+RNBQKBNRPP...PPP..P........P......ppP.......p...pp...ppprnbqkbnr	b	b8c6:1	French Defense: Advance
+RNBQKBNRPP...PPP..P........P......ppP.....n.p...pp...pppr.bqkbnr	w	g1f3:1	French Defense: Advance
+RNBQKB.RPP...PPP..P..N.....P......ppP.....n.p...pp...pppr.bqkbnr	b	d8b6:1	French Defense: Advance
+RNBQKB.RPP...PPP..P..N.....P......ppP....qn.p...pp...pppr.b.kbnr	w	a2a3:1	French Defense: Advance
+RNBQKB.R.P...PPPP.P..N.....P......ppP....qn.p...pp...pppr.b.kbnr	b	c5c4:1	French Defense: Advance
+RNBQKB.R.P...PPPP.P..N....pP.......pP....qn.p...pp...pppr.b.kbnr	w	b1d2:1	French Defense: Advance
+R.BQKB.R.P.N.PPPP.P..N....pP.......pP....qn.p...pp...pppr.b.kbnr	b	c6a5:1	French Defense: Advance
+R.BQKB.R.P.N.PPPP.P..N....pP....n..pP....q..p...pp...pppr.b.kbnr	w	f1e2:1	French Defense: Advance
+R.BQK..R.P.NBPPPP.P..N....pP....n..pP....q..p...pp...pppr.b.kbnr	b	c8d7:1	French Defense: Advance
+R.BQKBNRPPP..PPP..N........PP......p........p...ppp..ppprnbqkbnr	b	f8b4:1,g8f6:1	French Defense: Winawer
+R.BQKBNRPPP..PPP..N......b.PP......p........p...ppp..ppprnbqk.nr	w	e4e5:1	French Defense: Winawer
+R.BQKBNRPPP..PPP..N......b.P.......pP.......p...ppp..ppprnbqk.nr	b	c7c5:1	French Defense: Winawer
+R.BQKBNRPPP..PPP..N......b.P......ppP.......p...pp...ppprnbqk.nr	w	a2a3:1	French Defense: Winawer
+R.BQKBNR.PP..PPPP.N......b.P......ppP.......p...pp...ppprnbqk.nr	b	b4c3:1	French Defense: Winawer
+R.BQKBNR.PP..PPPP.b........P......ppP.......p...pp...ppprnbqk.nr	w	b2c3:1	French Defense: Winawer
+R.BQKBNR..P..PPPP.P........P......ppP.......p...pp...ppprnbqk.nr	b	g8e7:1	French Defense: Winawer
+R.BQKBNR..P..PPPP.P........P......ppP.......p...pp..nppprnbqk..r	w	d1g4:1	French Defense: Winawer
+R.B.KBNR..P..PPPP.P........P..Q...ppP.......p...pp..nppprnbqk..r	b	d8c7:1	French Defense: Winawer
+R.B.KBNR..P..PPPP.P........P..Q...ppP.......p...ppq.nppprnb.k..r	w	g4g7:1	French Defense: Winawer
+R.B.KBNR..P..PPPP.P........P......ppP.......p...ppq.npQprnb.k..r	b	h8g8:1	French Defense: Winawer
+R.B.KBNR..P..PPPP.P........P......ppP.......p...ppq.npQprnb.k.r.	w	g7h7:1	French Defense: Winawer
+R.B.KBNR..P..PPPP.P........P......ppP.......p...ppq.np.Qrnb.k.r.	b	c5d4:1	French Defense: Winawer
+R.B.KBNR..P..PPPP.P........p.......pP.......p...ppq.np.Qrnb.k.r.	w	g1e2:1	French Defense: Winawer
+R.B.KB.R..P.NPPPP.P........p.......pP.......p...ppq.np.Qrnb.k.r.	b	b8c6:1	French Defense: Winawer
+R.BQKBNRPPP..PPP..N........PP......p........pn..ppp..ppprnbqkb.r	w	c1g5:1	French Defense: Classical
+R..QKBNRPPP..PPP..N........PP......p..B.....pn..ppp..ppprnbqkb.r	b	f8e7:1	French Defense: Classical
+R..QKBNRPPP..PPP..N........PP......p..B.....pn..ppp.bppprnbqk..r	w	e4e5:1	French Defense: Classical
+R..QKBNRPPP..PPP..N........P.......pP.B.....pn..ppp.bppprnbqk..r	b	f6d7:1	French Defense: Classical
+R..QKBNRPPP..PPP..N........P.......pP.B.....p...pppnbppprnbqk..r	w	g5e7:1	French Defense: Classical
+R..QKBNRPPP..PPP..N........P.......pP.......p...pppnBppprnbqk..r	b	d8e7:1	French Defense: Classical
+R..QKBNRPPP..PPP..N........P.......pP.......p...pppnqppprnb.k..r	w	f2f4:1	French Defense: Classical
+R..QKBNRPPP...PP..N........P.P.....pP.......p...pppnqppprnb.k..r	b	e8g8:1	French Defense: Classical
+R..QKBNRPPP...PP..N........P.P.....pP.......p...pppnqppprnb..rk.	w	g1f3:1	French Defense: Classical
+R..QKB.RPPP...PP..N..N.....P.P.....pP.......p...pppnqppprnb..rk.	b	c7c5:1	French Defense: Classical
+R..QKB.RPPP...PP..N..N.....P.P....ppP.......p...pp.nqppprnb..rk.	w	d1d2:1	French Defense: Classical
+R...KB.RPPPQ..PP..N..N.....P.P....ppP.......p...pp.nqppprnb..rk.	b	b8c6:1	French Defense: Classical
+R.BQKBNRPPPN.PPP...........PP......p........p...ppp..ppprnbqkbnr	b	g8f6:1	French Defense: Tarrasch
+R.BQKBNRPPPN.PPP...........PP......p........pn..ppp..ppprnbqkb.r	w	e4e5:1	French Defense: Tarrasch
+R.BQKBNRPPPN.PPP...........P.......pP.......pn..ppp..ppprnbqkb.r	b	f6d7:1	French Defense: Tarrasch
+R.BQKBNRPPPN.PPP...........P.......pP.......p...pppn.ppprnbqkb.r	w	f1d3:1	French Defense: Tarrasch
+R.BQK.NRPPPN.PPP...B.......P.......pP.......p...pppn.ppprnbqkb.r	b	c7c5:1	French Defense: Tarrasch
+R.BQK.NRPPPN.PPP...B.......P......ppP.......p...pp.n.ppprnbqkb.r	w	c2c3:1	French Defense: Tarrasch
+R.BQK.NRPP.N.PPP..PB.......P......ppP.......p...pp.n.ppprnbqkb.r	b	b8c6:1	French Defense: Tarrasch
+R.BQK.NRPP.N.PPP..PB.......P......ppP.....n.p...pp.n.pppr.bqkb.r	w	g1e2:1	French Defense: Tarrasch
+R.BQK..RPP.NNPPP..PB.......P......ppP.....n.p...pp.n.pppr.bqkb.r	b	c5d4:1	French Defense: Tarrasch
+R.BQK..RPP.NNPPP..PB.......p.......pP.....n.p...pp.n.pppr.bqkb.r	w	c3d4:1	French Defense: Tarrasch
+R.BQK..RPP.NNPPP...B.......P.......pP.....n.p...pp.n.pppr.bqkb.r	b	f7f6:1	French Defense: Tarrasch
+RNBQKBNRPPP..PPP...........P.......P........p...ppp..ppprnbqkbnr	b	e6d5:1	French Defense: Exchange
+RNBQKBNRPPP..PPP...........P.......p............ppp..ppprnbqkbnr	w	g1f3:1	French Defense: Exchange
+RNBQKB.RPPP..PPP.....N.....P.......p............ppp..ppprnbqkbnr	b	g8f6:1	French Defense: Exchange
+RNBQKB.RPPP..PPP.....N.....P.......p.........n..ppp..ppprnbqkb.r	w	f1d3:1	French Defense: Exchange
+RNBQK..RPPP..PPP...B.N.....P.......p.........n..ppp..ppprnbqkb.r	b	f8d6:1	French Defense: Exchange
+RNBQK..RPPP..PPP...B.N.....P.......p.......b.n..ppp..ppprnbqk..r	w	e1g1:1	French Defense: Exchange
+RNBQ.RK.PPP..PPP...B.N.....P.......p.......b.n..ppp..ppprnbqk..r	b	e8g8:1	French Defense: Exchange
+RNBQ.RK.PPP..PPP...B.N.....P.......p.......b.n..ppp..ppprnbq.rk.	w	c1g5:1	French Defense: Exchange
+RN.Q.RK.PPP..PPP...B.N.....P.......p..B....b.n..ppp..ppprnbq.rk.	b	c8g4:1	French Defense: Exchange
+RN.Q.RK.PPP..PPP...B.N.....P..b....p..B....b.n..ppp..ppprn.q.rk.	w	b1d2:1	French Defense: Exchange
+R..Q.RK.PPPN.PPP...B.N.....P..b....p..B....b.n..ppp..ppprn.q.rk.	b	b8d7:1	French Defense: Exchange
+RNBQKBNRPPPP.PPP............P.............p.....pp.ppppprnbqkbnr	w	d2d4:4	Caro-Kann Defense
+RNBQKBNRPPP..PPP...........PP.............p.....pp.ppppprnbqkbnr	b	d7d5:4	Caro-Kann Defense: Classical
+RNBQKBNRPPP..PPP...........PP......p......p.....pp..pppprnbqkbnr	w	e4d5:2,b1c3:1,e4e5:1	Caro-Kann Defense: Classical
+R.BQKBNRPPP..PPP..N........PP......p......p.....pp..pppprnbqkbnr	b	d5e4:1	Caro-Kann Defense: Classical
+R.BQKBNRPPP..PPP..N........Pp.............p.....pp..pppprnbqkbnr	w	c3e4:1	Caro-Kann Defense: Classical
+R.BQKBNRPPP..PPP...........PN.............p.....pp..pppprnbqkbnr	b	c8f5:1	Caro-Kann Defense: Classical
+R.BQKBNRPPP..PPP...........PN........b....p.....pp..pppprn.qkbnr	w	e4g3:1	Caro-Kann Defense: Classical
+R.BQKBNRPPP..PPP......N....P.........b....p.....pp..pppprn.qkbnr	b	f5g6:1	Caro-Kann Defense: Classical
+R.BQKBNRPPP..PPP......N....P..............p...b.pp..pppprn.qkbnr	w	h2h4:1	Caro-Kann Defense: Classical
+R.BQKBNRPPP..PP.......N....P...P..........p...b.pp..pppprn.qkbnr	b	h7h6:1	Caro-Kann Defense: Classical
+R.BQKBNRPPP..PP.......N....P...P..........p...bppp..ppp.rn.qkbnr	w	g1f3:1	Caro-Kann Defense: Classical
+R.BQKB.RPPP..PP......NN....P...P..........p...bppp..ppp.rn.qkbnr	b	b8d7:1	Caro-Kann Defense: Classical
+R.BQKB.RPPP..PP......NN....P...P..........p...bppp.nppp.r..qkbnr	w	h4h5:1	Caro-Kann Defense: Classical
+R.BQKB.RPPP..PP......NN....P...........P..p...bppp.nppp.r..qkbnr	b	g6h7:1	Caro-Kann Defense: Classical
+R.BQKB.RPPP..PP......NN....P...........P..p....ppp.npppbr..qkbnr	w	f1d3:1	Caro-Kann Defense: Classical
+R.BQK..RPPP..PP....B.NN....P...........P..p....ppp.npppbr..qkbnr	b	h7d3:1	Caro-Kann Defense: Classical
+R.BQK..RPPP..PP....b.NN....P...........P..p....ppp.nppp.r..qkbnr	w	d1d3:1	Caro-Kann Defense: Classical
+R.B.K..RPPP..PP....Q.NN....P...........P..p....ppp.nppp.r..qkbnr	b	e7e6:1	Caro-Kann Defense: Classical
+RNBQKBNRPPP..PPP...........P.......pP.....p.....pp..pppprnbqkbnr	b	c8f5:1	Caro-Kann Defense: Advance
+RNBQKBNRPPP..PPP...........P.......pPb....p.....pp..pppprn.qkbnr	w	g1f3:1	Caro-Kann Defense: Advance
+RNBQKB.RPPP..PPP.....N.....P.......pPb....p.....pp..pppprn.qkbnr	b	e7e6:1	Caro-Kann Defense: Advance
+RNBQKB.RPPP..PPP.....N.....P.......pPb....p.p...pp...ppprn.qkbnr	w	f1e2:1	Caro-Kann Defense: Advance
+RNBQK..RPPP.BPPP.....N.....P.......pPb....p.p...pp...ppprn.qkbnr	b	c6c5:1	Caro-Kann Defense: Advance
+RNBQK..RPPP.BPPP.....N.....P......ppPb......p...pp...ppprn.qkbnr	w	c1e3:1	Caro-Kann Defense: Advance
+RN.QK..RPPP.BPPP....BN.....P......ppPb......p...pp...ppprn.qkbnr	b	b8d7:1	Caro-Kann Defense: Advance
+RNBQKBNRPPP..PPP...........P.......P......p.....pp..pppprnbqkbnr	b	c6d5:2	Caro-Kann Defense: Exchange
+RNBQKBNRPPP..PPP...........P.......p............pp..pppprnbqkbnr	w	f1d3:1,c2c4:1	Caro-Kann Defense: Exchange
+RNBQK.NRPPP..PPP...B.......P.......p............pp..pppprnbqkbnr	b	b8c6:1	Caro-Kann Defense: Exchange
+RNBQK.NRPPP..PPP...B.......P.......p......n.....pp..ppppr.bqkbnr	w	c2c3:1	Caro-Kann Defense: Exchange
+RNBQK.NRPP...PPP..PB.......P.......p......n.....pp..ppppr.bqkbnr	b	g8f6:1	Caro-Kann Defense: Exchange
+RNBQK.NRPP...PPP..PB.......P.......p......n..n..pp..ppppr.bqkb.r	w	c1f4:1	Caro-Kann Defense: Exchange
+RN.QK.NRPP...PPP..PB.......P.B.....p......n..n..pp..ppppr.bqkb.r	b	c8g4:1	Caro-Kann Defense: Exchange
+RN.QK.NRPP...PPP..PB.......P.Bb....p......n..n..pp..ppppr..qkb.r	w	d1b3:1	Caro-Kann Defense: Exchange
+RN..K.NRPP...PPP.QPB.......P.Bb....p......n..n..pp..ppppr..qkb.r	b	d8d7:1	Caro-Kann Defense: Exchange
+RNBQKBNRPP...PPP..........PP.......p............pp..pppprnbqkbnr	b	g8f6:1	Caro-Kann Defense: Panov Attack
+RNBQKBNRPP...PPP..........PP.......p.........n..pp..pppprnbqkb.r	w	b1c3:1	Caro-Kann Defense: Panov Attack
+R.BQKBNRPP...PPP..N.......PP.......p.........n..pp..pppprnbqkb.r	b	e7e6:1	Caro-Kann Defense: Panov Attack
+R.BQKBNRPP...PPP..N.......PP.......p........pn..pp...ppprnbqkb.r	w	g1f3:1	Caro-Kann Defense: Panov Attack
+R.BQKB.RPP...PPP..N..N....PP.......p........pn..pp...ppprnbqkb.r	b	f8e7:1	Caro-Kann Defense: Panov Attack
+R.BQKB.RPP...PPP..N..N....PP.......p........pn..pp..bppprnbqk..r	w	c4d5:1	Caro-Kann Defense: Panov Attack
+R.BQKB.RPP...PPP..N..N.....P.......P........pn..pp..bppprnbqk..r	b	f6d5:1	Caro-Kann Defense: Panov Attack
+R.BQKB.RPP...PPP..N..N.....P.......n........p...pp..bppprnbqk..r	w	f1d3:1	Caro-Kann Defense: Panov Attack
+R.BQK..RPP...PPP..NB.N.....P.......n........p...pp..bppprnbqk..r	b	b8c6:1	Caro-Kann Defense: Panov Attack
+R.BQK..RPP...PPP..NB.N.....P.......n......n.p...pp..bpppr.bqk..r	w	e1g1:1	Caro-Kann Defense: Panov Attack
+R.BQ.RK.PP...PPP..NB.N.....P.......n......n.p...pp..bpppr.bqk..r	b	e8g8:1	Caro-Kann Defense: Panov Attack
+RNBQKBNRPPPP.PPP............P......p............ppp.pppprnbqkbnr	w	e4d5:1	Scandinavian Defense
+RNBQKBNRPPPP.PPP...................P............ppp.pppprnbqkbnr	b	d8d5:1	Scandinavian Defense: Main Line
+RNBQKBNRPPPP.PPP...................q............ppp.pppprnb.kbnr	w	b1c3:1	Scandinavian Defense: Main Line
+R.BQKBNRPPPP.PPP..N................q............ppp.pppprnb.kbnr	b	d5a5:1	Scandinavian Defense: Main Line
+R.BQKBNRPPPP.PPP..N.............q...............ppp.pppprnb.kbnr	w	d2d4:1	Scandinavian Defense: Main Line
+R.BQKBNRPPP..PPP..N........P....q...............ppp.pppprnb.kbnr	b	g8f6:1	Scandinavian Defense: Main Line
+R.BQKBNRPPP..PPP..N........P....q............n..ppp.pppprnb.kb.r	w	g1f3:1	Scandinavian Defense: Main Line
+R.BQKB.RPPP..PPP..N..N.....P....q............n..ppp.pppprnb.kb.r	b	c7c6:1	Scandinavian Defense: Main Line
+R.BQKB.RPPP..PPP..N..N.....P....q.........p..n..pp..pppprnb.kb.r	w	f1c4:1	Scandinavian Defense: Main Line
+R.BQK..RPPP..PPP..N..N....BP....q.........p..n..pp..pppprnb.kb.r	b	c8f5:1	Scandinavian Defense: Main Line
+R.BQK..RPPP..PPP..N..N....BP....q....b....p..n..pp..pppprn..kb.r	w	c1d2:1	Scandinavian Defense: Main Line
+R..QK..RPPPB.PPP..N..N....BP....q....b....p..n..pp..pppprn..kb.r	b	e7e6:1	Scandinavian Defense: Main Line
+RNBQKBNRPPPP.PPP............P................n..pppppppprnbqkb.r	w	e4e5:1	Alekhine's Defense
+RNBQKBNRPPPP.PPP....................P........n..pppppppprnbqkb.r	b	f6d5:1	Alekhine's Defense: Four Pawns
+RNBQKBNRPPPP.PPP...................nP...........pppppppprnbqkb.r	w	d2d4:1	Alekhine's Defense: Four Pawns
+RNBQKBNRPPP..PPP...........P.......nP...........pppppppprnbqkb.r	b	d7d6:1	Alekhine's Defense: Four Pawns
+RNBQKBNRPPP..PPP...........P.......nP......p....ppp.pppprnbqkb.r	w	g1f3:1	Alekhine's Defense: Four Pawns
+RNBQKB.RPPP..PPP.....N.....P.......nP......p....ppp.pppprnbqkb.r	b	c8g4:1	Alekhine's Defense: Four Pawns
+RNBQKB.RPPP..PPP.....N.....P..b....nP......p....ppp.pppprn.qkb.r	w	f1e2:1	Alekhine's Defense: Four Pawns
+RNBQK..RPPP.BPPP.....N.....P..b....nP......p....ppp.pppprn.qkb.r	b	e7e6:1	Alekhine's Defense: Four Pawns
+RNBQK..RPPP.BPPP.....N.....P..b....nP......pp...ppp..ppprn.qkb.r	w	e1g1:1	Alekhine's Defense: Four Pawns
+RNBQ.RK.PPP.BPPP.....N.....P..b....nP......pp...ppp..ppprn.qkb.r	b	f8e7:1	Alekhine's Defense: Four Pawns
+RNBQ.RK.PPP.BPPP.....N.....P..b....nP......pp...ppp.bppprn.qk..r	w	h2h3:1	Alekhine's Defense: Four Pawns
+RNBQ.RK.PPP.BPP......N.P...P..b....nP......pp...ppp.bppprn.qk..r	b	g4h5:1	Alekhine's Defense: Four Pawns
+RNBQ.RK.PPP.BPP......N.P...P.......nP..b...pp...ppp.bppprn.qk..r	w	c2c4:1	Alekhine's Defense: Four Pawns
+RNBQ.RK.PP..BPP......N.P..PP.......nP..b...pp...ppp.bppprn.qk..r	b	d5b6:1	Alekhine's Defense: Four Pawns
+RNBQKBNRPPPP.PPP............P..............p....ppp.pppprnbqkbnr	w	d2d4:1	Pirc Defense
+RNBQKBNRPPP..PPP...........PP..............p....ppp.pppprnbqkbnr	b	g8f6:1	Pirc Defense: Classical
+RNBQKBNRPPP..PPP...........PP..............p.n..ppp.pppprnbqkb.r	w	b1c3:1	Pirc Defense: Classical
+R.BQKBNRPPP..PPP..N........PP..............p.n..ppp.pppprnbqkb.r	b	g7g6:1	Pirc Defense: Classical
+R.BQKBNRPPP..PPP..N........PP..............p.np.ppp.pp.prnbqkb.r	w	g1f3:1	Pirc Defense: Classical
+R.BQKB.RPPP..PPP..N..N.....PP..............p.np.ppp.pp.prnbqkb.r	b	f8g7:1	Pirc Defense: Classical
+R.BQKB.RPPP..PPP..N..N.....PP..............p.np.ppp.ppbprnbqk..r	w	f1e2:1	Pirc Defense: Classical
+R.BQK..RPPP.BPPP..N..N.....PP..............p.np.ppp.ppbprnbqk..r	b	e8g8:1	Pirc Defense: Classical
+R.BQK..RPPP.BPPP..N..N.....PP..............p.np.ppp.ppbprnbq.rk.	w	e1g1:1	Pirc Defense: Classical
+R.BQ.RK.PPP.BPPP..N..N.....PP..............p.np.ppp.ppbprnbq.rk.	b	c7c6:1	Pirc Defense: Classical
+R.BQ.RK.PPP.BPPP..N..N.....PP.............pp.np.pp..ppbprnbq.rk.	w	a2a4:1	Pirc Defense: Classical
+R.BQ.RK..PP.BPPP..N..N..P..PP.............pp.np.pp..ppbprnbq.rk.	b	b8d7:1	Pirc Defense: Classical
+RNBQKBNRPPPP.PPP............P.................p.pppppp.prnbqkbnr	w	d2d4:1	Modern Defense
+RNBQKBNRPPP..PPP...........PP.................p.pppppp.prnbqkbnr	b	f8g7:1	Modern Defense: Main Line
+RNBQKBNRPPP..PPP...........PP.................p.ppppppbprnbqk.nr	w	b1c3:1	Modern Defense: Main Line
+R.BQKBNRPPP..PPP..N........PP.................p.ppppppbprnbqk.nr	b	d7d6:1	Modern Defense: Main Line
+R.BQKBNRPPP..PPP..N........PP..............p..p.ppp.ppbprnbqk.nr	w	c1e3:1	Modern Defense: Main Line
+R..QKBNRPPP..PPP..N.B......PP..............p..p.ppp.ppbprnbqk.nr	b	a7a6:1	Modern Defense: Main Line
+R..QKBNRPPP..PPP..N.B......PP...........p..p..p..pp.ppbprnbqk.nr	w	d1d2:1	Modern Defense: Main Line
+R...KBNRPPPQ.PPP..N.B......PP...........p..p..p..pp.ppbprnbqk.nr	b	b7b5:1	Modern Defense: Main Line
+R...KBNRPPPQ.PPP..N.B......PP....p......p..p..p...p.ppbprnbqk.nr	w	f2f3:1	Modern Defense: Main Line
+R...KBNRPPPQ..PP..N.BP.....PP....p......p..p..p...p.ppbprnbqk.nr	b	b8d7:1	Modern Defense: Main Line
+RNBQKBNRPP..PPPP..........PP.......p............ppp.pppprnbqkbnr	b	e7e6:2,c7c6:2,d5c4:1	Queen's Gambit
+RNBQKBNRPP..PPPP..........PP.......p........p...ppp..ppprnbqkbnr	w	b1c3:2	Queen's Gambit Declined
+R.BQKBNRPP..PPPP..N.......PP.......p........p...ppp..ppprnbqkbnr	b	g8f6:2	Queen's Gambit Declined
+R.BQKBNRPP..PPPP..N.......PP.......p........pn..ppp..ppprnbqkb.r	w	c1g5:1,c4d5:1	Queen's Gambit Declined
+R..QKBNRPP..PPPP..N.......PP.......p..B.....pn..ppp..ppprnbqkb.r	b	f8e7:1	Queen's Gambit Declined
+R..QKBNRPP..PPPP..N.......PP.......p..B.....pn..ppp.bppprnbqk..r	w	e2e3:1	Queen's Gambit Declined
+R..QKBNRPP...PPP..N.P.....PP.......p..B.....pn..ppp.bppprnbqk..r	b	e8g8:1	Queen's Gambit Declined
+R..QKBNRPP...PPP..N.P.....PP.......p..B.....pn..ppp.bppprnbq.rk.	w	g1f3:1	Queen's Gambit Declined
+R..QKB.RPP...PPP..N.PN....PP.......p..B.....pn..ppp.bppprnbq.rk.	b	h7h6:1	Queen's Gambit Declined
+R..QKB.RPP...PPP..N.PN....PP.......p..B.....pn.pppp.bpp.rnbq.rk.	w	g5h4:1	Queen's Gambit Declined
+R..QKB.RPP...PPP..N.PN....PP...B...p........pn.pppp.bpp.rnbq.rk.	b	b7b6:1	Queen's Gambit Declined
+R..QKB.RPP...PPP..N.PN....PP...B...p.....p..pn.pp.p.bpp.rnbq.rk.	w	c4d5:1	Queen's Gambit Declined
+R..QKB.RPP...PPP..N.PN.....P...B...P.....p..pn.pp.p.bpp.rnbq.rk.	b	f6d5:1	Queen's Gambit Declined
+R..QKB.RPP...PPP..N.PN.....P...B...n.....p..p..pp.p.bpp.rnbq.rk.	w	h4e7:1	Queen's Gambit Declined
+R..QKB.RPP...PPP..N.PN.....P.......n.....p..p..pp.p.Bpp.rnbq.rk.	b	d8e7:1	Queen's Gambit Declined
+R..QKB.RPP...PPP..N.PN.....P.......n.....p..p..pp.p.qpp.rnb..rk.	w	c3d5:1	Queen's Gambit Declined
+R..QKB.RPP...PPP....PN.....P.......N.....p..p..pp.p.qpp.rnb..rk.	b	e6d5:1	Queen's Gambit Declined
+R..QKB.RPP...PPP....PN.....P.......p.....p.....pp.p.qpp.rnb..rk.	w	a1c1:1	Queen's Gambit Declined
+..RQKB.RPP...PPP....PN.....P.......p.....p.....pp.p.qpp.rnb..rk.	b	c8e6:1	Queen's Gambit Declined
+R.BQKBNRPP..PPPP..N........P.......P........pn..ppp..ppprnbqkb.r	b	e6d5:1	Queen's Gambit Declined: Exchange
+R.BQKBNRPP..PPPP..N........P.......p.........n..ppp..ppprnbqkb.r	w	c1g5:1	Queen's Gambit Declined: Exchange
+R..QKBNRPP..PPPP..N........P.......p..B......n..ppp..ppprnbqkb.r	b	c7c6:1	Queen's Gambit Declined: Exchange
+R..QKBNRPP..PPPP..N........P.......p..B...p..n..pp...ppprnbqkb.r	w	d1c2:1	Queen's Gambit Declined: Exchange
+R...KBNRPPQ.PPPP..N........P.......p..B...p..n..pp...ppprnbqkb.r	b	f8e7:1	Queen's Gambit Declined: Exchange
+R...KBNRPPQ.PPPP..N........P.......p..B...p..n..pp..bppprnbqk..r	w	e2e3:1	Queen's Gambit Declined: Exchange
+R...KBNRPPQ..PPP..N.P......P.......p..B...p..n..pp..bppprnbqk..r	b	b8d7:1	Queen's Gambit Declined: Exchange
+R...KBNRPPQ..PPP..N.P......P.......p..B...p..n..pp.nbpppr.bqk..r	w	f1d3:1	Queen's Gambit Declined: Exchange
+R...K.NRPPQ..PPP..NBP......P.......p..B...p..n..pp.nbpppr.bqk..r	b	e8g8:1	Queen's Gambit Declined: Exchange
+R...K.NRPPQ..PPP..NBP......P.......p..B...p..n..pp.nbpppr.bq.rk.	w	g1e2:1	Queen's Gambit Declined: Exchange
+R...K..RPPQ.NPPP..NBP......P.......p..B...p..n..pp.nbpppr.bq.rk.	b	f8e8:1	Queen's Gambit Declined: Exchange
+RNBQKBNRPP..PPPP..........pP....................ppp.pppprnbqkbnr	w	g1f3:1	Queen's Gambit Accepted
+RNBQKB.RPP..PPPP.....N....pP....................ppp.pppprnbqkbnr	b	g8f6:1	Queen's Gambit Accepted
+RNBQKB.RPP..PPPP.....N....pP.................n..ppp.pppprnbqkb.r	w	e2e3:1	Queen's Gambit Accepted
+RNBQKB.RPP...PPP....PN....pP.................n..ppp.pppprnbqkb.r	b	e7e6:1	Queen's Gambit Accepted
+RNBQKB.RPP...PPP....PN....pP................pn..ppp..ppprnbqkb.r	w	f1c4:1	Queen's Gambit Accepted
+RNBQK..RPP...PPP....PN....BP................pn..ppp..ppprnbqkb.r	b	c7c5:1	Queen's Gambit Accepted
+RNBQK..RPP...PPP....PN....BP......p.........pn..pp...ppprnbqkb.r	w	e1g1:1	Queen's Gambit Accepted
+RNBQ.RK.PP...PPP....PN....BP......p.........pn..pp...ppprnbqkb.r	b	a7a6:1	Queen's Gambit Accepted
+RNBQ.RK.PP...PPP....PN....BP......p.....p...pn...p...ppprnbqkb.r	w	d1e2:1	Queen's Gambit Accepted
+RNB..RK.PP..QPPP....PN....BP......p.....p...pn...p...ppprnbqkb.r	b	b7b5:1	Queen's Gambit Accepted
+RNB..RK.PP..QPPP....PN....BP.....pp.....p...pn.......ppprnbqkb.r	w	c4b3:1	Queen's Gambit Accepted
+RNB..RK.PP..QPPP.B..PN.....P.....pp.....p...pn.......ppprnbqkb.r	b	c8b7:1	Queen's Gambit Accepted
+RNB..RK.PP..QPPP.B..PN.....P.....pp.....p...pn...b...ppprn.qkb.r	w	f1d1:1	Queen's Gambit Accepted
+RNBR..K.PP..QPPP.B..PN.....P.....pp.....p...pn...b...ppprn.qkb.r	b	b8d7:1	Queen's Gambit Accepted
+RNBR..K.PP..QPPP.B..PN.....P.....pp.....p...pn...b.n.pppr..qkb.r	w	b1c3:1	Queen's Gambit Accepted
+R.BR..K.PP..QPPP.BN.PN.....P.....pp.....p...pn...b.n.pppr..qkb.r	b	d8b6:1	Queen's Gambit Accepted
+RNBQKBNRPP..PPPP..........PP.......p......p.....pp..pppprnbqkbnr	w	g1f3:2	Slav Defense
+RNBQKB.RPP..PPPP.....N....PP.......p......p.....pp..pppprnbqkbnr	b	g8f6:2	Slav Defense
+RNBQKB.RPP..PPPP.....N....PP.......p......p..n..pp..pppprnbqkb.r	w	b1c3:2	Slav Defense
+R.BQKB.RPP..PPPP..N..N....PP.......p......p..n..pp..pppprnbqkb.r	b	d5c4:1,e7e6:1	Slav Defense
+R.BQKB.RPP..PPPP..N..N....pP..............p..n..pp..pppprnbqkb.r	w	a2a4:1	Slav Defense
+R.BQKB.R.P..PPPP..N..N..P.pP..............p..n..pp..pppprnbqkb.r	b	c8f5:1	Slav Defense
+R.BQKB.R.P..PPPP..N..N..P.pP.........b....p..n..pp..pppprn.qkb.r	w	e2e3:1	Slav Defense
+R.BQKB.R.P...PPP..N.PN..P.pP.........b....p..n..pp..pppprn.qkb.r	b	e7e6:1	Slav Defense
+R.BQKB.R.P...PPP..N.PN..P.pP.........b....p.pn..pp...ppprn.qkb.r	w	f1c4:1	Slav Defense
+R.BQK..R.P...PPP..N.PN..P.BP.........b....p.pn..pp...ppprn.qkb.r	b	f8b4:1	Slav Defense
+R.BQK..R.P...PPP..N.PN..PbBP.........b....p.pn..pp...ppprn.qk..r	w	e1g1:1	Slav Defense
+R.BQ.RK..P...PPP..N.PN..PbBP.........b....p.pn..pp...ppprn.qk..r	b	b8d7:1	Slav Defense
+R.BQ.RK..P...PPP..N.PN..PbBP.........b....p.pn..pp.n.pppr..qk..r	w	d1e2:1	Slav Defense
+R.B..RK..P..QPPP..N.PN..PbBP.........b....p.pn..pp.n.pppr..qk..r	b	f5g6:1	Slav Defense
+R.BQKB.RPP..PPPP..N..N....PP.......p......p.pn..pp...ppprnbqkb.r	w	e2e3:1	Semi-Slav Defense: Meran
+R.BQKB.RPP...PPP..N.PN....PP.......p......p.pn..pp...ppprnbqkb.r	b	b8d7:1	Semi-Slav Defense: Meran
+R.BQKB.RPP...PPP..N.PN....PP.......p......p.pn..pp.n.pppr.bqkb.r	w	f1d3:1	Semi-Slav Defense: Meran
+R.BQK..RPP...PPP..NBPN....PP.......p......p.pn..pp.n.pppr.bqkb.r	b	d5c4:1	Semi-Slav Defense: Meran
+R.BQK..RPP...PPP..NBPN....pP..............p.pn..pp.n.pppr.bqkb.r	w	d3c4:1	Semi-Slav Defense: Meran
+R.BQK..RPP...PPP..N.PN....BP..............p.pn..pp.n.pppr.bqkb.r	b	b7b5:1	Semi-Slav Defense: Meran
+R.BQK..RPP...PPP..N.PN....BP.....p........p.pn..p..n.pppr.bqkb.r	w	c4d3:1	Semi-Slav Defense: Meran
+R.BQK..RPP...PPP..NBPN.....P.....p........p.pn..p..n.pppr.bqkb.r	b	c8b7:1	Semi-Slav Defense: Meran
+R.BQK..RPP...PPP..NBPN.....P.....p........p.pn..pb.n.pppr..qkb.r	w	e1g1:1	Semi-Slav Defense: Meran
+R.BQ.RK.PP...PPP..NBPN.....P.....p........p.pn..pb.n.pppr..qkb.r	b	a7a6:1	Semi-Slav Defense: Meran
+R.BQ.RK.PP...PPP..NBPN.....P.....p......p.p.pn...b.n.pppr..qkb.r	w	e3e4:1	Semi-Slav Defense: Meran
+R.BQ.RK.PP...PPP..NB.N.....PP....p......p.p.pn...b.n.pppr..qkb.r	b	c6c5:1	Semi-Slav Defense: Meran
+RNBQKBNRPPP.PPPP...........P.................n..pppppppprnbqkb.r	w	c2c4:14,c1g5:1,g1f3:1	Indian Defense
+RNBQKBNRPP..PPPP..........PP.................n..pppppppprnbqkb.r	b	g7g6:5,e7e6:5,c7c5:2,e7e5:1,d7d6:1	Grunfeld Defense: Exchange
+RNBQKBNRPP..PPPP..........PP.................np.pppppp.prnbqkb.r	w	b1c3:4,g2g3:1	Grunfeld Defense: Exchange
+R.BQKBNRPP..PPPP..N.......PP.................np.pppppp.prnbqkb.r	b	d7d5:2,f8g7:2	Grunfeld Defense: Exchange
+R.BQKBNRPP..PPPP..N.......PP.......p.........np.ppp.pp.prnbqkb.r	w	c4d5:1,g1f3:1	Grunfeld Defense: Exchange
+R.BQKBNRPP..PPPP..N........P.......P.........np.ppp.pp.prnbqkb.r	b	f6d5:1	Grunfeld Defense: Exchange
+R.BQKBNRPP..PPPP..N........P.......n..........p.ppp.pp.prnbqkb.r	w	e2e4:1	Grunfeld Defense: Exchange
+R.BQKBNRPP...PPP..N........PP......n..........p.ppp.pp.prnbqkb.r	b	d5c3:1	Grunfeld Defense: Exchange
+R.BQKBNRPP...PPP..n........PP.................p.ppp.pp.prnbqkb.r	w	b2c3:1	Grunfeld Defense: Exchange
+R.BQKBNRP....PPP..P........PP.................p.ppp.pp.prnbqkb.r	b	f8g7:1	Grunfeld Defense: Exchange
+R.BQKBNRP....PPP..P........PP.................p.ppp.ppbprnbqk..r	w	g1f3:1	Grunfeld Defense: Exchange
+R.BQKB.RP....PPP..P..N.....PP.................p.ppp.ppbprnbqk..r	b	c7c5:1	Grunfeld Defense: Exchange
+R.BQKB.RP....PPP..P..N.....PP.....p...........p.pp..ppbprnbqk..r	w	c1e3:1	Grunfeld Defense: Exchange
+R..QKB.RP....PPP..P.BN.....PP.....p...........p.pp..ppbprnbqk..r	b	d8a5:1	Grunfeld Defense: Exchange
+R..QKB.RP....PPP..P.BN.....PP...q.p...........p.pp..ppbprnb.k..r	w	d1d2:1	Grunfeld Defense: Exchange
+R...KB.RP..Q.PPP..P.BN.....PP...q.p...........p.pp..ppbprnb.k..r	b	c8g4:1	Grunfeld Defense: Exchange
+R.BQKB.RPP..PPPP..N..N....PP.......p.........np.ppp.pp.prnbqkb.r	b	f8g7:1	Grunfeld Defense: Russian
+R.BQKB.RPP..PPPP..N..N....PP.......p.........np.ppp.ppbprnbqk..r	w	d1b3:1	Grunfeld Defense: Russian
+R.B.KB.RPP..PPPP.QN..N....PP.......p.........np.ppp.ppbprnbqk..r	b	d5c4:1	Grunfeld Defense: Russian
+R.B.KB.RPP..PPPP.QN..N....pP.................np.ppp.ppbprnbqk..r	w	b3c4:1	Grunfeld Defense: Russian
+R.B.KB.RPP..PPPP..N..N....QP.................np.ppp.ppbprnbqk..r	b	e8g8:1	Grunfeld Defense: Russian
+R.B.KB.RPP..PPPP..N..N....QP.................np.ppp.ppbprnbq.rk.	w	e2e4:1	Grunfeld Defense: Russian
+R.B.KB.RPP...PPP..N..N....QPP................np.ppp.ppbprnbq.rk.	b	b8a6:1	Grunfeld Defense: Russian
+R.B.KB.RPP...PPP..N..N....QPP...........n....np.ppp.ppbpr.bq.rk.	w	f1e2:1	Grunfeld Defense: Russian
+R.B.K..RPP..BPPP..N..N....QPP...........n....np.ppp.ppbpr.bq.rk.	b	c7c5:1	Grunfeld Defense: Russian
+R.B.K..RPP..BPPP..N..N....QPP.....p.....n....np.pp..ppbpr.bq.rk.	w	d4d5:1	Grunfeld Defense: Russian
+R.B.K..RPP..BPPP..N..N....Q.P.....pP....n....np.pp..ppbpr.bq.rk.	b	e7e6:1	Grunfeld Defense: Russian
+R.B.K..RPP..BPPP..N..N....Q.P.....pP....n...pnp.pp...pbpr.bq.rk.	w	e1g1:1	Grunfeld Defense: Russian
+R.B..RK.PP..BPPP..N..N....Q.P.....pP....n...pnp.pp...pbpr.bq.rk.	b	e6d5:1	Grunfeld Defense: Russian
+R.B..RK.PP..BPPP..N..N....Q.P.....pp....n....np.pp...pbpr.bq.rk.	w	e4d5:1	Grunfeld Defense: Russian
+R.BQKBNRPP..PPPP..N.......PP.................np.ppppppbprnbqk..r	w	e2e4:2	King's Indian Defense: Classical
+R.BQKBNRPP...PPP..N.......PPP................np.ppppppbprnbqk..r	b	d7d6:2	King's Indian Defense: Classical
+R.BQKBNRPP...PPP..N.......PPP..............p.np.ppp.ppbprnbqk..r	w	g1f3:2,f2f3:1	King's Indian Defense: Classical
+R.BQKB.RPP...PPP..N..N....PPP..............p.np.ppp.ppbprnbqk..r	b	e8g8:2	King's Indian Defense: Classical
+R.BQKB.RPP...PPP..N..N....PPP..............p.np.ppp.ppbprnbq.rk.	w	f1e2:2	King's Indian Defense: Classical
+R.BQK..RPP..BPPP..N..N....PPP..............p.np.ppp.ppbprnbq.rk.	b	e7e5:2	King's Indian Defense: Classical
+R.BQK..RPP..BPPP..N..N....PPP.......p......p.np.ppp..pbprnbq.rk.	w	e1g1:2	King's Indian Defense: Classical
+R.BQ.RK.PP..BPPP..N..N....PPP.......p......p.np.ppp..pbprnbq.rk.	b	b8c6:2	King's Indian Defense: Classical
+R.BQ.RK.PP..BPPP..N..N....PPP.......p.....np.np.ppp..pbpr.bq.rk.	w	d4d5:2	King's Indian Defense: Classical
+R.BQ.RK.PP..BPPP..N..N....P.P......Pp.....np.np.ppp..pbpr.bq.rk.	b	c6e7:2	King's Indian Defense: Classical
+R.BQ.RK.PP..BPPP..N..N....P.P......Pp......p.np.ppp.npbpr.bq.rk.	w	f3e1:1	English Opening: Anglo-Indian
+R.BQNRK.PP..BPPP..N.......P.P......Pp......p.np.ppp.npbpr.bq.rk.	b	f6d7:1	King's Indian Defense: Classical
+R.BQNRK.PP..BPPP..N.......P.P......Pp......p..p.pppnnpbpr.bq.rk.	w	c1e3:1	King's Indian Defense: Classical
+R..QNRK.PP..BPPP..N.B.....P.P......Pp......p..p.pppnnpbpr.bq.rk.	b	f7f5:1	King's Indian Defense: Classical
+R.BQKBNRPP....PP..N..P....PPP..............p.np.ppp.ppbprnbqk..r	b	e8g8:1	King's Indian Defense: Samisch
+R.BQKBNRPP....PP..N..P....PPP..............p.np.ppp.ppbprnbq.rk.	w	c1e3:1	King's Indian Defense: Samisch
+R..QKBNRPP....PP..N.BP....PPP..............p.np.ppp.ppbprnbq.rk.	b	e7e5:1	King's Indian Defense: Samisch
+R..QKBNRPP....PP..N.BP....PPP.......p......p.np.ppp..pbprnbq.rk.	w	d4d5:1	King's Indian Defense: Samisch
+R..QKBNRPP....PP..N.BP....P.P......Pp......p.np.ppp..pbprnbq.rk.	b	f6h5:1	King's Indian Defense: Samisch
+R..QKBNRPP....PP..N.BP....P.P......Pp..n...p..p.ppp..pbprnbq.rk.	w	d1d2:1	King's Indian Defense: Samisch
+R...KBNRPP.Q..PP..N.BP....P.P......Pp..n...p..p.ppp..pbprnbq.rk.	b	f7f5:1	King's Indian Defense: Samisch
+R...KBNRPP.Q..PP..N.BP....P.P......Ppp.n...p..p.ppp...bprnbq.rk.	w	e1c1:1	King's Indian Defense: Samisch
+..KR.BNRPP.Q..PP..N.BP....P.P......Ppp.n...p..p.ppp...bprnbq.rk.	b	b8a6:1	King's Indian Defense: Samisch
+RNBQKBNRPP..PP.P......P...PP.................np.pppppp.prnbqkb.r	b	f8g7:1	King's Indian Defense: Fianchetto
+RNBQKBNRPP..PP.P......P...PP.................np.ppppppbprnbqk..r	w	f1g2:1	King's Indian Defense: Fianchetto
+RNBQK.NRPP..PPBP......P...PP.................np.ppppppbprnbqk..r	b	e8g8:1	King's Indian Defense: Fianchetto
+RNBQK.NRPP..PPBP......P...PP.................np.ppppppbprnbq.rk.	w	b1c3:1	King's Indian Defense: Fianchetto
+R.BQK.NRPP..PPBP..N...P...PP.................np.ppppppbprnbq.rk.	b	d7d6:1	King's Indian Defense: Fianchetto
+R.BQK.NRPP..PPBP..N...P...PP...............p.np.ppp.ppbprnbq.rk.	w	g1f3:1	King's Indian Defense: Fianchetto
+R.BQK..RPP..PPBP..N..NP...PP...............p.np.ppp.ppbprnbq.rk.	b	b8d7:1	King's Indian Defense: Fianchetto
+R.BQK..RPP..PPBP..N..NP...PP...............p.np.pppnppbpr.bq.rk.	w	e1g1:1	King's Indian Defense: Fianchetto
+R.BQ.RK.PP..PPBP..N..NP...PP...............p.np.pppnppbpr.bq.rk.	b	e7e5:1	King's Indian Defense: Fianchetto
+R.BQ.RK.PP..PPBP..N..NP...PP........p......p.np.pppn.pbpr.bq.rk.	w	e2e4:1	King's Indian Defense: Fianchetto
+R.BQ.RK.PP...PBP..N..NP...PPP.......p......p.np.pppn.pbpr.bq.rk.	b	c7c6:1	King's Indian Defense: Fianchetto
+R.BQ.RK.PP...PBP..N..NP...PPP.......p.....pp.np.pp.n.pbpr.bq.rk.	w	h2h3:1	King's Indian Defense: Fianchetto
+R.BQ.RK.PP...PB...N..NPP..PPP.......p.....pp.np.pp.n.pbpr.bq.rk.	b	d8b6:1	King's Indian Defense: Fianchetto
+RNBQKBNRPP..PPPP..........PP................pn..pppp.ppprnbqkb.r	w	b1c3:2,g1f3:2,g2g3:1	Nimzo-Indian Defense: Rubinstein
+R.BQKBNRPP..PPPP..N.......PP................pn..pppp.ppprnbqkb.r	b	f8b4:2	Nimzo-Indian Defense: Rubinstein
+R.BQKBNRPP..PPPP..N......bPP................pn..pppp.ppprnbqk..r	w	e2e3:1,d1c2:1	Nimzo-Indian Defense: Rubinstein
+R.BQKBNRPP...PPP..N.P....bPP................pn..pppp.ppprnbqk..r	b	e8g8:1	Nimzo-Indian Defense: Rubinstein
+R.BQKBNRPP...PPP..N.P....bPP................pn..pppp.ppprnbq.rk.	w	f1d3:1	Nimzo-Indian Defense: Rubinstein
+R.BQK.NRPP...PPP..NBP....bPP................pn..pppp.ppprnbq.rk.	b	d7d5:1	Nimzo-Indian Defense: Rubinstein
+R.BQK.NRPP...PPP..NBP....bPP.......p........pn..ppp..ppprnbq.rk.	w	g1f3:1	Nimzo-Indian Defense: Rubinstein
+R.BQK..RPP...PPP..NBPN...bPP.......p........pn..ppp..ppprnbq.rk.	b	c7c5:1	Nimzo-Indian Defense: Rubinstein
+R.BQK..RPP...PPP..NBPN...bPP......pp........pn..pp...ppprnbq.rk.	w	e1g1:1	Nimzo-Indian Defense: Rubinstein
+R.BQ.RK.PP...PPP..NBPN...bPP......pp........pn..pp...ppprnbq.rk.	b	b8c6:1	Nimzo-Indian Defense: Rubinstein
+R.BQ.RK.PP...PPP..NBPN...bPP......pp......n.pn..pp...pppr.bq.rk.	w	a2a3:1	Nimzo-Indian Defense: Rubinstein
+R.BQ.RK..P...PPPP.NBPN...bPP......pp......n.pn..pp...pppr.bq.rk.	b	b4c3:1	Nimzo-Indian Defense: Rubinstein
+R.BQ.RK..P...PPPP.bBPN....PP......pp......n.pn..pp...pppr.bq.rk.	w	b2c3:1	Nimzo-Indian Defense: Rubinstein
+R.BQ.RK......PPPP.PBPN....PP......pp......n.pn..pp...pppr.bq.rk.	b	d5c4:1	Nimzo-Indian Defense: Rubinstein
+R.BQ.RK......PPPP.PBPN....pP......p.......n.pn..pp...pppr.bq.rk.	w	d3c4:1	Nimzo-Indian Defense: Rubinstein
+R.BQ.RK......PPPP.P.PN....BP......p.......n.pn..pp...pppr.bq.rk.	b	d8c7:1	Nimzo-Indian Defense: Rubinstein
+R.B.KBNRPPQ.PPPP..N......bPP................pn..pppp.ppprnbqk..r	b	e8g8:1	Nimzo-Indian Defense: Classical
+R.B.KBNRPPQ.PPPP..N......bPP................pn..pppp.ppprnbq.rk.	w	a2a3:1	Nimzo-Indian Defense: Classical
+R.B.KBNR.PQ.PPPPP.N......bPP................pn..pppp.ppprnbq.rk.	b	b4c3:1	Nimzo-Indian Defense: Classical
+R.B.KBNR.PQ.PPPPP.b.......PP................pn..pppp.ppprnbq.rk.	w	c2c3:1	Nimzo-Indian Defense: Classical
+R.B.KBNR.P..PPPPP.Q.......PP................pn..pppp.ppprnbq.rk.	b	b7b6:1	Nimzo-Indian Defense: Classical
+R.B.KBNR.P..PPPPP.Q.......PP.............p..pn..p.pp.ppprnbq.rk.	w	c1g5:1	Nimzo-Indian Defense: Classical
+R...KBNR.P..PPPPP.Q.......PP..........B..p..pn..p.pp.ppprnbq.rk.	b	c8b7:1	Nimzo-Indian Defense: Classical
+R...KBNR.P..PPPPP.Q.......PP..........B..p..pn..pbpp.ppprn.q.rk.	w	e2e3:1	Nimzo-Indian Defense: Classical
+R...KBNR.P...PPPP.Q.P.....PP..........B..p..pn..pbpp.ppprn.q.rk.	b	d7d6:1	Nimzo-Indian Defense: Classical
+R...KBNR.P...PPPP.Q.P.....PP..........B..p.ppn..pbp..ppprn.q.rk.	w	f2f3:1	Nimzo-Indian Defense: Classical
+R...KBNR.P....PPP.Q.PP....PP..........B..p.ppn..pbp..ppprn.q.rk.	b	b8d7:1	Nimzo-Indian Defense: Classical
+RNBQKB.RPP..PPPP.....N....PP................pn..pppp.ppprnbqkb.r	b	b7b6:1,f8b4:1	Queen's Indian Defense
+RNBQKB.RPP..PPPP.....N....PP.............p..pn..p.pp.ppprnbqkb.r	w	g2g3:1	Queen's Indian Defense
+RNBQKB.RPP..PP.P.....NP...PP.............p..pn..p.pp.ppprnbqkb.r	b	c8a6:1	Queen's Indian Defense
+RNBQKB.RPP..PP.P.....NP...PP............bp..pn..p.pp.ppprn.qkb.r	w	b2b3:1	Queen's Indian Defense
+RNBQKB.RP...PP.P.P...NP...PP............bp..pn..p.pp.ppprn.qkb.r	b	f8b4:1	Queen's Indian Defense
+RNBQKB.RP...PP.P.P...NP..bPP............bp..pn..p.pp.ppprn.qk..r	w	c1d2:1	Queen's Indian Defense
+RN.QKB.RP..BPP.P.P...NP..bPP............bp..pn..p.pp.ppprn.qk..r	b	b4e7:1	Queen's Indian Defense
+RN.QKB.RP..BPP.P.P...NP...PP............bp..pn..p.ppbppprn.qk..r	w	f1g2:1	Queen's Indian Defense
+RN.QK..RP..BPPBP.P...NP...PP............bp..pn..p.ppbppprn.qk..r	b	c7c6:1	Queen's Indian Defense
+RN.QK..RP..BPPBP.P...NP...PP............bpp.pn..p..pbppprn.qk..r	w	d2c3:1	Queen's Indian Defense
+RN.QK..RP...PPBP.PB..NP...PP............bpp.pn..p..pbppprn.qk..r	b	d7d5:1	Queen's Indian Defense
+RN.QK..RP...PPBP.PB..NP...PP.......p....bpp.pn..p...bppprn.qk..r	w	f3e5:1	Queen's Indian Defense
+RN.QK..RP...PPBP.PB...P...PP.......pN...bpp.pn..p...bppprn.qk..r	b	f6d7:1	Queen's Indian Defense
+RN.QK..RP...PPBP.PB...P...PP.......pN...bpp.p...p..nbppprn.qk..r	w	e5d7:1	Queen's Indian Defense
+RN.QK..RP...PPBP.PB...P...PP.......p....bpp.p...p..Nbppprn.qk..r	b	b8d7:1	Queen's Indian Defense
+RN.QK..RP...PPBP.PB...P...PP.......p....bpp.p...p..nbpppr..qk..r	w	b1d2:1	Queen's Indian Defense
+R..QK..RP..NPPBP.PB...P...PP.......p....bpp.p...p..nbpppr..qk..r	b	e8g8:1	Queen's Indian Defense
+RNBQKB.RPP..PPPP.....N...bPP................pn..pppp.ppprnbqk..r	w	c1d2:1	Bogo-Indian Defense
+RN.QKB.RPP.BPPPP.....N...bPP................pn..pppp.ppprnbqk..r	b	d8e7:1	Bogo-Indian Defense
+RN.QKB.RPP.BPPPP.....N...bPP................pn..ppppqppprnb.k..r	w	g2g3:1	Bogo-Indian Defense
+RN.QKB.RPP.BPP.P.....NP..bPP................pn..ppppqppprnb.k..r	b	b8c6:1	Bogo-Indian Defense
+RN.QKB.RPP.BPP.P.....NP..bPP..............n.pn..ppppqpppr.b.k..r	w	b1c3:1	Bogo-Indian Defense
+R..QKB.RPP.BPP.P..N..NP..bPP..............n.pn..ppppqpppr.b.k..r	b	b4c3:1	Bogo-Indian Defense
+R..QKB.RPP.BPP.P..b..NP...PP..............n.pn..ppppqpppr.b.k..r	w	d2c3:1	Bogo-Indian Defense
+R..QKB.RPP..PP.P..B..NP...PP..............n.pn..ppppqpppr.b.k..r	b	f6e4:1	Bogo-Indian Defense
+R..QKB.RPP..PP.P..B..NP...PPn.............n.p...ppppqpppr.b.k..r	w	a1c1:1	Bogo-Indian Defense
+..RQKB.RPP..PP.P..B..NP...PPn.............n.p...ppppqpppr.b.k..r	b	e8g8:1	Bogo-Indian Defense
+RNBQKBNRPP..PP.P......P...PP................pn..pppp.ppprnbqkb.r	b	d7d5:1	Catalan Opening
+RNBQKBNRPP..PP.P......P...PP.......p........pn..ppp..ppprnbqkb.r	w	f1g2:1	Catalan Opening
+RNBQK.NRPP..PPBP......P...PP.......p........pn..ppp..ppprnbqkb.r	b	f8e7:1	Catalan Opening
+RNBQK.NRPP..PPBP......P...PP.......p........pn..ppp.bppprnbqk..r	w	g1f3:1	Catalan Opening
+RNBQK..RPP..PPBP.....NP...PP.......p........pn..ppp.bppprnbqk..r	b	e8g8:1	Catalan Opening
+RNBQK..RPP..PPBP.....NP...PP.......p........pn..ppp.bppprnbq.rk.	w	e1g1:1	Catalan Opening
+RNBQ.RK.PP..PPBP.....NP...PP.......p........pn..ppp.bppprnbq.rk.	b	d5c4:1	Catalan Opening
+RNBQ.RK.PP..PPBP.....NP...pP................pn..ppp.bppprnbq.rk.	w	d1c2:1	Catalan Opening
+RNB..RK.PPQ.PPBP.....NP...pP................pn..ppp.bppprnbq.rk.	b	a7a6:1	Catalan Opening
+RNB..RK.PPQ.PPBP.....NP...pP............p...pn...pp.bppprnbq.rk.	w	c2c4:1	Catalan Opening
+RNB..RK.PP..PPBP.....NP...QP............p...pn...pp.bppprnbq.rk.	b	b7b5:1	Catalan Opening
+RNB..RK.PP..PPBP.....NP...QP.....p......p...pn....p.bppprnbq.rk.	w	c4c2:1	Catalan Opening
+RNB..RK.PPQ.PPBP.....NP....P.....p......p...pn....p.bppprnbq.rk.	b	c8b7:1	Catalan Opening
+RNB..RK.PPQ.PPBP.....NP....P.....p......p...pn...bp.bppprn.q.rk.	w	c1d2:1	Catalan Opening
+RN...RK.PPQBPPBP.....NP....P.....p......p...pn...bp.bppprn.q.rk.	b	b8c6:1	Catalan Opening
+RNBQKBNRPP..PPPP..........PP......p..........n..pp.ppppprnbqkb.r	w	d4d5:2	Benoni Defense: Modern
+RNBQKBNRPP..PPPP..........P.......pP.........n..pp.ppppprnbqkb.r	b	e7e6:1,b7b5:1	Benoni Defense: Modern
+RNBQKBNRPP..PPPP..........P.......pP........pn..pp.p.ppprnbqkb.r	w	b1c3:1	Benoni Defense: Modern
+R.BQKBNRPP..PPPP..N.......P.......pP........pn..pp.p.ppprnbqkb.r	b	e6d5:1	Benoni Defense: Modern
+R.BQKBNRPP..PPPP..N.......P.......pp.........n..pp.p.ppprnbqkb.r	w	c4d5:1	Benoni Defense: Modern
+R.BQKBNRPP..PPPP..N...............pP.........n..pp.p.ppprnbqkb.r	b	d7d6:1	Benoni Defense: Modern
+R.BQKBNRPP..PPPP..N...............pP.......p.n..pp...ppprnbqkb.r	w	e2e4:1	Benoni Defense: Modern
+R.BQKBNRPP...PPP..N.........P.....pP.......p.n..pp...ppprnbqkb.r	b	g7g6:1	Benoni Defense: Modern
+R.BQKBNRPP...PPP..N.........P.....pP.......p.np.pp...p.prnbqkb.r	w	g1f3:1	Benoni Defense: Modern
+R.BQKB.RPP...PPP..N..N......P.....pP.......p.np.pp...p.prnbqkb.r	b	f8g7:1	Benoni Defense: Modern
+R.BQKB.RPP...PPP..N..N......P.....pP.......p.np.pp...pbprnbqk..r	w	f1e2:1	Benoni Defense: Modern
+R.BQK..RPP..BPPP..N..N......P.....pP.......p.np.pp...pbprnbqk..r	b	e8g8:1	Benoni Defense: Modern
+R.BQK..RPP..BPPP..N..N......P.....pP.......p.np.pp...pbprnbq.rk.	w	e1g1:1	Benoni Defense: Modern
+R.BQ.RK.PP..BPPP..N..N......P.....pP.......p.np.pp...pbprnbq.rk.	b	f8e8:1	Benoni Defense: Modern
+R.BQ.RK.PP..BPPP..N..N......P.....pP.......p.np.pp...pbprnbqr.k.	w	f3d2:1	Benoni Defense: Modern
+R.BQ.RK.PP.NBPPP..N.........P.....pP.......p.np.pp...pbprnbqr.k.	b	b8a6:1	Benoni Defense: Modern
+RNBQKBNRPP..PPPP..........P......ppP.........n..p..ppppprnbqkb.r	w	c4b5:1	Benko Gambit
+RNBQKBNRPP..PPPP.................PpP.........n..p..ppppprnbqkb.r	b	a7a6:1	Benko Gambit
+RNBQKBNRPP..PPPP.................PpP....p....n.....ppppprnbqkb.r	w	b5a6:1	Benko Gambit
+RNBQKBNRPP..PPPP..................pP....P....n.....ppppprnbqkb.r	b	c8a6:1	Benko Gambit
+RNBQKBNRPP..PPPP..................pP....b....n.....ppppprn.qkb.r	w	b1c3:1	Benko Gambit
+R.BQKBNRPP..PPPP..N...............pP....b....n.....ppppprn.qkb.r	b	d7d6:1	Benko Gambit
+R.BQKBNRPP..PPPP..N...............pP....b..p.n......pppprn.qkb.r	w	e2e4:1	Benko Gambit
+R.BQKBNRPP...PPP..N.........P.....pP....b..p.n......pppprn.qkb.r	b	a6f1:1	Benko Gambit
+R.BQKbNRPP...PPP..N.........P.....pP.......p.n......pppprn.qkb.r	w	e1f1:1	Benko Gambit
+R.BQ.KNRPP...PPP..N.........P.....pP.......p.n......pppprn.qkb.r	b	g7g6:1	Benko Gambit
+R.BQ.KNRPP...PPP..N.........P.....pP.......p.np.....pp.prn.qkb.r	w	g2g3:1	Benko Gambit
+R.BQ.KNRPP...P.P..N...P.....P.....pP.......p.np.....pp.prn.qkb.r	b	f8g7:1	Benko Gambit
+R.BQ.KNRPP...P.P..N...P.....P.....pP.......p.np.....ppbprn.qk..r	w	f1g2:1	Benko Gambit
+R.BQ..NRPP...PKP..N...P.....P.....pP.......p.np.....ppbprn.qk..r	b	e8g8:1	Benko Gambit
+RNBQKBNRPP..PPPP..........PP........p........n..pppp.ppprnbqkb.r	w	d4e5:1	Budapest Gambit
+RNBQKBNRPP..PPPP..........P.........P........n..pppp.ppprnbqkb.r	b	f6g4:1	Budapest Gambit
+RNBQKBNRPP..PPPP..........P...n.....P...........pppp.ppprnbqkb.r	w	c1f4:1	Budapest Gambit
+RN.QKBNRPP..PPPP..........P..Bn.....P...........pppp.ppprnbqkb.r	b	b8c6:1	Budapest Gambit
+RN.QKBNRPP..PPPP..........P..Bn.....P.....n.....pppp.pppr.bqkb.r	w	g1f3:1	Budapest Gambit
+RN.QKB.RPP..PPPP.....N....P..Bn.....P.....n.....pppp.pppr.bqkb.r	b	f8b4:1	Budapest Gambit
+RN.QKB.RPP..PPPP.....N...bP..Bn.....P.....n.....pppp.pppr.bqk..r	w	b1d2:1	Budapest Gambit
+R..QKB.RPP.NPPPP.....N...bP..Bn.....P.....n.....pppp.pppr.bqk..r	b	d8e7:1	Budapest Gambit
+R..QKB.RPP.NPPPP.....N...bP..Bn.....P.....n.....ppppqpppr.b.k..r	w	a2a3:1	Budapest Gambit
+R..QKB.R.P.NPPPPP....N...bP..Bn.....P.....n.....ppppqpppr.b.k..r	b	g4e5:1	Budapest Gambit
+RNBQKBNRPP..PPPP..........PP...............p.n..ppp.pppprnbqkb.r	w	b1c3:1	Old Indian Defense
+R.BQKBNRPP..PPPP..N.......PP...............p.n..ppp.pppprnbqkb.r	b	b8d7:1	Old Indian Defense
+R.BQKBNRPP..PPPP..N.......PP...............p.n..pppnppppr.bqkb.r	w	e2e4:1	Old Indian Defense
+R.BQKBNRPP...PPP..N.......PPP..............p.n..pppnppppr.bqkb.r	b	e7e5:1	Old Indian Defense
+R.BQKBNRPP...PPP..N.......PPP.......p......p.n..pppn.pppr.bqkb.r	w	g1f3:1	Old Indian Defense
+R.BQKB.RPP...PPP..N..N....PPP.......p......p.n..pppn.pppr.bqkb.r	b	f8e7:1	Old Indian Defense
+R.BQKB.RPP...PPP..N..N....PPP.......p......p.n..pppnbpppr.bqk..r	w	f1e2:1	Old Indian Defense
+R.BQK..RPP..BPPP..N..N....PPP.......p......p.n..pppnbpppr.bqk..r	b	c7c6:1	Old Indian Defense
+R.BQK..RPP..BPPP..N..N....PPP.......p.....pp.n..pp.nbpppr.bqk..r	w	e1g1:1	Old Indian Defense
+R.BQ.RK.PP..BPPP..N..N....PPP.......p.....pp.n..pp.nbpppr.bqk..r	b	e8g8:1	Old Indian Defense
+R.BQ.RK.PP..BPPP..N..N....PPP.......p.....pp.n..pp.nbpppr.bq.rk.	w	f1e1:1	Old Indian Defense
+R.BQR.K.PP..BPPP..N..N....PPP.......p.....pp.n..pp.nbpppr.bq.rk.	b	f8e8:1	Old Indian Defense
+RNBQKBNRPPP.PPPP...........P.........p..........ppppp.pprnbqkbnr	w	g2g3:1,c2c4:1	Dutch Defense
+RNBQKBNRPPP.PP.P......P....P.........p..........ppppp.pprnbqkbnr	b	g8f6:1	Dutch Defense: Leningrad
+RNBQKBNRPPP.PP.P......P....P.........p.......n..ppppp.pprnbqkb.r	w	f1g2:1	Dutch Defense: Leningrad
+RNBQK.NRPPP.PPBP......P....P.........p.......n..ppppp.pprnbqkb.r	b	g7g6:1	Dutch Defense: Leningrad
+RNBQK.NRPPP.PPBP......P....P.........p.......np.ppppp..prnbqkb.r	w	g1f3:1	Dutch Defense: Leningrad
+RNBQK..RPPP.PPBP.....NP....P.........p.......np.ppppp..prnbqkb.r	b	f8g7:1	Dutch Defense: Leningrad
+RNBQK..RPPP.PPBP.....NP....P.........p.......np.ppppp.bprnbqk..r	w	e1g1:1	Dutch Defense: Leningrad
+RNBQ.RK.PPP.PPBP.....NP....P.........p.......np.ppppp.bprnbqk..r	b	e8g8:1	Dutch Defense: Leningrad
+RNBQ.RK.PPP.PPBP.....NP....P.........p.......np.ppppp.bprnbq.rk.	w	c2c4:1	Dutch Defense: Leningrad
+RNBQ.RK.PP..PPBP.....NP...PP.........p.......np.ppppp.bprnbq.rk.	b	d7d6:1	Dutch Defense: Leningrad
+RNBQ.RK.PP..PPBP.....NP...PP.........p.....p.np.ppp.p.bprnbq.rk.	w	b1c3:1	Dutch Defense: Leningrad
+R.BQ.RK.PP..PPBP..N..NP...PP.........p.....p.np.ppp.p.bprnbq.rk.	b	d8e8:1	Dutch Defense: Leningrad
+R.BQ.RK.PP..PPBP..N..NP...PP.........p.....p.np.ppp.p.bprnb.qrk.	w	d4d5:1	Dutch Defense: Leningrad
+R.BQ.RK.PP..PPBP..N..NP...P........P.p.....p.np.ppp.p.bprnb.qrk.	b	b8a6:1	Dutch Defense: Leningrad
+RNBQKBNRPP..PPPP..........PP.........p..........ppppp.pprnbqkbnr	b	g8f6:1	Dutch Defense: Stonewall
+RNBQKBNRPP..PPPP..........PP.........p.......n..ppppp.pprnbqkb.r	w	g2g3:1	Dutch Defense: Stonewall
+RNBQKBNRPP..PP.P......P...PP.........p.......n..ppppp.pprnbqkb.r	b	e7e6:1	Dutch Defense: Stonewall
+RNBQKBNRPP..PP.P......P...PP.........p......pn..pppp..pprnbqkb.r	w	f1g2:1	Dutch Defense: Stonewall
+RNBQK.NRPP..PPBP......P...PP.........p......pn..pppp..pprnbqkb.r	b	d7d5:1	Dutch Defense: Stonewall
+RNBQK.NRPP..PPBP......P...PP.......p.p......pn..ppp...pprnbqkb.r	w	g1f3:1	Dutch Defense: Stonewall
+RNBQK..RPP..PPBP.....NP...PP.......p.p......pn..ppp...pprnbqkb.r	b	c7c6:1	Dutch Defense: Stonewall
+RNBQK..RPP..PPBP.....NP...PP.......p.p....p.pn..pp....pprnbqkb.r	w	e1g1:1	Dutch Defense: Stonewall
+RNBQ.RK.PP..PPBP.....NP...PP.......p.p....p.pn..pp....pprnbqkb.r	b	f8d6:1	Dutch Defense: Stonewall
+RNBQ.RK.PP..PPBP.....NP...PP.......p.p....pbpn..pp....pprnbqk..r	w	b2b3:1	Dutch Defense: Stonewall
+RNBQ.RK.P...PPBP.P...NP...PP.......p.p....pbpn..pp....pprnbqk..r	b	d8e7:1	Dutch Defense: Stonewall
+RNBQ.RK.P...PPBP.P...NP...PP.......p.p....pbpn..pp..q.pprnb.k..r	w	c1a3:1	Dutch Defense: Stonewall
+RN.Q.RK.P...PPBPBP...NP...PP.......p.p....pbpn..pp..q.pprnb.k..r	b	d6a3:1	Dutch Defense: Stonewall
+RN.Q.RK.P...PPBPbP...NP...PP.......p.p....p.pn..pp..q.pprnb.k..r	w	b1a3:1	Dutch Defense: Stonewall
+R..Q.RK.P...PPBPNP...NP...PP.......p.p....p.pn..pp..q.pprnb.k..r	b	e8g8:1	Dutch Defense: Stonewall
+RNBQKB.RPPP.PPPP.....N.....P.......p............ppp.pppprnbqkbnr	b	g8f6:2	London System
+RNBQKB.RPPP.PPPP.....N.....P.......p.........n..ppp.pppprnbqkb.r	w	c1f4:1,e2e3:1	London System
+RN.QKB.RPPP.PPPP.....N.....P.B.....p.........n..ppp.pppprnbqkb.r	b	e7e6:1	London System
+RN.QKB.RPPP.PPPP.....N.....P.B.....p........pn..ppp..ppprnbqkb.r	w	e2e3:1	London System
+RN.QKB.RPPP..PPP....PN.....P.B.....p........pn..ppp..ppprnbqkb.r	b	c7c5:1	London System
+RN.QKB.RPPP..PPP....PN.....P.B....pp........pn..pp...ppprnbqkb.r	w	c2c3:1	London System
+RN.QKB.RPP...PPP..P.PN.....P.B....pp........pn..pp...ppprnbqkb.r	b	b8c6:1	London System
+RN.QKB.RPP...PPP..P.PN.....P.B....pp......n.pn..pp...pppr.bqkb.r	w	b1d2:1	London System
+R..QKB.RPP.N.PPP..P.PN.....P.B....pp......n.pn..pp...pppr.bqkb.r	b	f8d6:1	London System
+R..QKB.RPP.N.PPP..P.PN.....P.B....pp......nbpn..pp...pppr.bqk..r	w	f4g3:1	London System
+R..QKB.RPP.N.PPP..P.PNB....P......pp......nbpn..pp...pppr.bqk..r	b	e8g8:1	London System
+R..QKB.RPP.N.PPP..P.PNB....P......pp......nbpn..pp...pppr.bq.rk.	w	f1d3:1	London System
+R..QK..RPP.N.PPP..PBPNB....P......pp......nbpn..pp...pppr.bq.rk.	b	b7b6:1	London System
+R..QK..RPP.N.PPP..PBPNB....P......pp.....pnbpn..p....pppr.bq.rk.	w	f3e5:1	London System
+R..QK..RPP.N.PPP..PBP.B....P......ppN....pnbpn..p....pppr.bq.rk.	b	c8b7:1	London System
+RN.QKBNRPPP.PPPP...........P..........B......n..pppppppprnbqkb.r	b	f6e4:1	Trompowsky Attack
+RN.QKBNRPPP.PPPP...........Pn.........B.........pppppppprnbqkb.r	w	g5f4:1	Trompowsky Attack
+RN.QKBNRPPP.PPPP...........PnB..................pppppppprnbqkb.r	b	c7c5:1	Trompowsky Attack
+RN.QKBNRPPP.PPPP...........PnB....p.............pp.ppppprnbqkb.r	w	f2f3:1	Trompowsky Attack
+RN.QKBNRPPP.P.PP.....P.....PnB....p.............pp.ppppprnbqkb.r	b	d8a5:1	Trompowsky Attack
+RN.QKBNRPPP.P.PP.....P.....PnB..q.p.............pp.ppppprnb.kb.r	w	c2c3:1	Trompowsky Attack
+RN.QKBNRPP..P.PP..P..P.....PnB..q.p.............pp.ppppprnb.kb.r	b	e4f6:1	Trompowsky Attack
+RN.QKBNRPP..P.PP..P..P.....P.B..q.p..........n..pp.ppppprnb.kb.r	w	d4c5:1	Trompowsky Attack
+RN.QKBNRPP..P.PP..P..P.......B..q.P..........n..pp.ppppprnb.kb.r	b	e7e6:1	Trompowsky Attack
+RN.QKBNRPP..P.PP..P..P.......B..q.P.........pn..pp.p.ppprnb.kb.r	w	b1d2:1	Trompowsky Attack
+R..QKBNRPP.NP.PP..P..P.......B..q.P.........pn..pp.p.ppprnb.kb.r	b	f8c5:1	Trompowsky Attack
+RNBQKB.RPPP..PPP....PN.....P.......p.........n..ppp.pppprnbqkb.r	b	e7e6:1	Colle System
+RNBQKB.RPPP..PPP....PN.....P.......p........pn..ppp..ppprnbqkb.r	w	f1d3:1	Colle System
+RNBQK..RPPP..PPP...BPN.....P.......p........pn..ppp..ppprnbqkb.r	b	c7c5:1	Colle System
+RNBQK..RPPP..PPP...BPN.....P......pp........pn..pp...ppprnbqkb.r	w	c2c3:1	Colle System
+RNBQK..RPP...PPP..PBPN.....P......pp........pn..pp...ppprnbqkb.r	b	b8c6:1	Colle System
+RNBQK..RPP...PPP..PBPN.....P......pp......n.pn..pp...pppr.bqkb.r	w	b1d2:1	Colle System
+R.BQK..RPP.N.PPP..PBPN.....P......pp......n.pn..pp...pppr.bqkb.r	b	f8d6:1	Colle System
+R.BQK..RPP.N.PPP..PBPN.....P......pp......nbpn..pp...pppr.bqk..r	w	e1g1:1	Colle System
+R.BQ.RK.PP.N.PPP..PBPN.....P......pp......nbpn..pp...pppr.bqk..r	b	e8g8:1	Colle System
+R.BQ.RK.PP.N.PPP..PBPN.....P......pp......nbpn..pp...pppr.bq.rk.	w	d4c5:1	Colle System
+R.BQ.RK.PP.N.PPP..PBPN............Pp......nbpn..pp...pppr.bq.rk.	b	d6c5:1	Colle System
+R.BQ.RK.PP.N.PPP..PBPN............bp......n.pn..pp...pppr.bq.rk.	w	e3e4:1	Colle System
+R.BQ.RK.PP.N.PPP..PB.N......P.....bp......n.pn..pp...pppr.bq.rk.	b	d5e4:1	Colle System
+R.BQ.RK.PP.N.PPP..PB.N......p.....b.......n.pn..pp...pppr.bq.rk.	w	d2e4:1	Colle System
+R.BQ.RK.PP...PPP..PB.N......N.....b.......n.pn..pp...pppr.bq.rk.	b	f6e4:1	Colle System
+R.BQ.RK.PP...PPP..PB.N......n.....b.......n.p...pp...pppr.bq.rk.	w	d3e4:1	Colle System
+RNBQKB.RPPP.PPPP.....N.....P.................n..pppppppprnbqkb.r	b	e7e6:1	Torre Attack
+RNBQKB.RPPP.PPPP.....N.....P................pn..pppp.ppprnbqkb.r	w	c1g5:1	Torre Attack
+RN.QKB.RPPP.PPPP.....N.....P..........B.....pn..pppp.ppprnbqkb.r	b	c7c5:1	Torre Attack
+RN.QKB.RPPP.PPPP.....N.....P......p...B.....pn..pp.p.ppprnbqkb.r	w	e2e3:1	Torre Attack
+RN.QKB.RPPP..PPP....PN.....P......p...B.....pn..pp.p.ppprnbqkb.r	b	d8b6:1	Torre Attack
+RN.QKB.RPPP..PPP....PN.....P......p...B..q..pn..pp.p.ppprnb.kb.r	w	b1d2:1	Torre Attack
+R..QKB.RPPPN.PPP....PN.....P......p...B..q..pn..pp.p.ppprnb.kb.r	b	b8c6:1	Torre Attack
+R..QKB.RPPPN.PPP....PN.....P......p...B..qn.pn..pp.p.pppr.b.kb.r	w	c2c3:1	Torre Attack
+R..QKB.RPP.N.PPP..P.PN.....P......p...B..qn.pn..pp.p.pppr.b.kb.r	b	f8e7:1	Torre Attack
+R..QKB.RPP.N.PPP..P.PN.....P......p...B..qn.pn..pp.pbpppr.b.k..r	w	f1d3:1	Torre Attack
+R..QK..RPP.N.PPP..PBPN.....P......p...B..qn.pn..pp.pbpppr.b.k..r	b	d7d6:1	Torre Attack
+R..QK..RPP.N.PPP..PBPN.....P......p...B..qnppn..pp..bpppr.b.k..r	w	d1c2:1	Torre Attack
+R...K..RPPQN.PPP..PBPN.....P......p...B..qnppn..pp..bpppr.b.k..r	b	c8d7:1	Torre Attack
+RNBQKBNRPP.PPPPP..........P.....................pppppppprnbqkbnr	b	g8f6:2,c7c5:1,e7e5:1	English Opening
+RNBQKBNRPP.PPPPP..........P.......p.............pp.ppppprnbqkbnr	w	b1c3:1	English Opening: Symmetrical
+R.BQKBNRPP.PPPPP..N.......P.......p.............pp.ppppprnbqkbnr	b	b8c6:1	English Opening: Symmetrical
+R.BQKBNRPP.PPPPP..N.......P.......p.......n.....pp.pppppr.bqkbnr	w	g2g3:1	English Opening: Symmetrical
+R.BQKBNRPP.PPP.P..N...P...P.......p.......n.....pp.pppppr.bqkbnr	b	g7g6:1	English Opening: Symmetrical
+R.BQKBNRPP.PPP.P..N...P...P.......p.......n...p.pp.ppp.pr.bqkbnr	w	f1g2:1	English Opening: Symmetrical
+R.BQK.NRPP.PPPBP..N...P...P.......p.......n...p.pp.ppp.pr.bqkbnr	b	f8g7:1	English Opening: Symmetrical
+R.BQK.NRPP.PPPBP..N...P...P.......p.......n...p.pp.pppbpr.bqk.nr	w	g1f3:1	English Opening: Symmetrical
+R.BQK..RPP.PPPBP..N..NP...P.......p.......n...p.pp.pppbpr.bqk.nr	b	e7e6:1	English Opening: Symmetrical
+R.BQK..RPP.PPPBP..N..NP...P.......p.......n.p.p.pp.p.pbpr.bqk.nr	w	e1g1:1	English Opening: Symmetrical
+R.BQ.RK.PP.PPPBP..N..NP...P.......p.......n.p.p.pp.p.pbpr.bqk.nr	b	g8e7:1	English Opening: Symmetrical
+R.BQ.RK.PP.PPPBP..N..NP...P.......p.......n.p.p.pp.pnpbpr.bqk..r	w	d2d3:1	English Opening: Symmetrical
+R.BQ.RK.PP..PPBP..NP.NP...P.......p.......n.p.p.pp.pnpbpr.bqk..r	b	e8g8:1	English Opening: Symmetrical
+R.BQ.RK.PP..PPBP..NP.NP...P.......p.......n.p.p.pp.pnpbpr.bq.rk.	w	a2a3:1	English Opening: Symmetrical
+R.BQ.RK..P..PPBPP.NP.NP...P.......p.......n.p.p.pp.pnpbpr.bq.rk.	b	d7d6:1	English Opening: Symmetrical
+RNBQKBNRPP.PPPPP..........P.........p...........pppp.ppprnbqkbnr	w	b1c3:1	English Opening: Reversed Sicilian
+R.BQKBNRPP.PPPPP..N.......P.........p...........pppp.ppprnbqkbnr	b	g8f6:1	English Opening: Reversed Sicilian
+R.BQKBNRPP.PPPPP..N.......P.........p........n..pppp.ppprnbqkb.r	w	g1f3:2	English Opening: Reversed Sicilian
+R.BQKB.RPP.PPPPP..N..N....P.........p........n..pppp.ppprnbqkb.r	b	b8c6:2	English Opening: Reversed Sicilian
+R.BQKB.RPP.PPPPP..N..N....P.........p.....n..n..pppp.pppr.bqkb.r	w	g2g3:2	English Opening: Reversed Sicilian
+R.BQKB.RPP.PPP.P..N..NP...P.........p.....n..n..pppp.pppr.bqkb.r	b	d7d5:2	English Opening: Reversed Sicilian
+R.BQKB.RPP.PPP.P..N..NP...P........pp.....n..n..ppp..pppr.bqkb.r	w	c4d5:2	English Opening: Reversed Sicilian
+R.BQKB.RPP.PPP.P..N..NP............Pp.....n..n..ppp..pppr.bqkb.r	b	f6d5:2	English Opening: Reversed Sicilian
+R.BQKB.RPP.PPP.P..N..NP............np.....n.....ppp..pppr.bqkb.r	w	f1g2:2	English Opening: Reversed Sicilian
+R.BQK..RPP.PPPBP..N..NP............np.....n.....ppp..pppr.bqkb.r	b	d5b6:2	English Opening: Reversed Sicilian
+R.BQK..RPP.PPPBP..N..NP.............p....nn.....ppp..pppr.bqkb.r	w	e1g1:2	English Opening: Reversed Sicilian
+R.BQ.RK.PP.PPPBP..N..NP.............p....nn.....ppp..pppr.bqkb.r	b	f8e7:2	English Opening: Reversed Sicilian
+R.BQ.RK.PP.PPPBP..N..NP.............p....nn.....ppp.bpppr.bqk..r	w	d2d3:2	English Opening: Reversed Sicilian
+R.BQ.RK.PP..PPBP..NP.NP.............p....nn.....ppp.bpppr.bqk..r	b	e8g8:2	English Opening: Reversed Sicilian
+R.BQ.RK.PP..PPBP..NP.NP.............p....nn.....ppp.bpppr.bq.rk.	w	c1e3:1	English Opening: Four Knights
+R..Q.RK.PP..PPBP..NPBNP.............p....nn.....ppp.bpppr.bq.rk.	b	c8e6:1	English Opening: Reversed Sicilian
+RNBQKBNRPP.PPPPP..........P..................n..pppppppprnbqkb.r	w	b1c3:2	English Opening: Anglo-Indian
+R.BQKBNRPP.PPPPP..N.......P..................n..pppppppprnbqkb.r	b	g7g6:1,e7e5:1	English Opening: Anglo-Indian
+R.BQKBNRPP.PPPPP..N.......P..................np.pppppp.prnbqkb.r	w	e2e4:1	English Opening: Anglo-Indian
+R.BQKBNRPP.P.PPP..N.......P.P................np.pppppp.prnbqkb.r	b	d7d6:1	English Opening: Anglo-Indian
+R.BQKBNRPP.P.PPP..N.......P.P..............p.np.ppp.pp.prnbqkb.r	w	d2d4:1	English Opening: Anglo-Indian
+R.BQKBNRPP...PPP..N.......PPP..............p.np.ppp.pp.prnbqkb.r	b	f8g7:1	English Opening: Anglo-Indian
+RNBQKB.RPPPPPPPP.....N..........................pppppppprnbqkbnr	b	d7d5:2,g8f6:1	Reti Opening
+RNBQKB.RPPPPPPPP.....N.............p............ppp.pppprnbqkbnr	w	c2c4:1,g2g3:1	Reti Opening: Main Line
+RNBQKB.RPP.PPPPP.....N....P........p............ppp.pppprnbqkbnr	b	e7e6:1	Reti Opening: Main Line
+RNBQKB.RPP.PPPPP.....N....P........p........p...ppp..ppprnbqkbnr	w	g2g3:1	Reti Opening: Main Line
+RNBQKB.RPP.PPP.P.....NP...P........p........p...ppp..ppprnbqkbnr	b	g8f6:1	Reti Opening: Main Line
+RNBQKB.RPP.PPP.P.....NP...P........p........pn..ppp..ppprnbqkb.r	w	f1g2:1	Reti Opening: Main Line
+RNBQK..RPP.PPPBP.....NP...P........p........pn..ppp..ppprnbqkb.r	b	f8e7:1	Reti Opening: Main Line
+RNBQK..RPP.PPPBP.....NP...P........p........pn..ppp.bppprnbqk..r	w	e1g1:1	Reti Opening: Main Line
+RNBQ.RK.PP.PPPBP.....NP...P........p........pn..ppp.bppprnbqk..r	b	e8g8:1	Reti Opening: Main Line
+RNBQ.RK.PP.PPPBP.....NP...P........p........pn..ppp.bppprnbq.rk.	w	b2b3:1	Reti Opening: Main Line
+RNBQ.RK.P..PPPBP.P...NP...P........p........pn..ppp.bppprnbq.rk.	b	c7c5:1	Reti Opening: Main Line
+RNBQ.RK.P..PPPBP.P...NP...P.......pp........pn..pp..bppprnbq.rk.	w	c1b2:1	Reti Opening: Main Line
+RN.Q.RK.PB.PPPBP.P...NP...P.......pp........pn..pp..bppprnbq.rk.	b	b8c6:1	Reti Opening: Main Line
+RN.Q.RK.PB.PPPBP.P...NP...P.......pp......n.pn..pp..bpppr.bq.rk.	w	e2e3:1	Reti Opening: Main Line
+RN.Q.RK.PB.P.PBP.P..PNP...P.......pp......n.pn..pp..bpppr.bq.rk.	b	b7b6:1	Reti Opening: Main Line
+RN.Q.RK.PB.P.PBP.P..PNP...P.......pp.....pn.pn..p...bpppr.bq.rk.	w	b1c3:1	Reti Opening: Main Line
+R..Q.RK.PB.P.PBP.PN.PNP...P.......pp.....pn.pn..p...bpppr.bq.rk.	b	c8b7:1	Reti Opening: Main Line
+RNBQKB.RPPPPPP.P.....NP............p............ppp.pppprnbqkbnr	b	g8f6:1	King's Indian Attack
+RNBQKB.RPPPPPP.P.....NP............p.........n..ppp.pppprnbqkb.r	w	f1g2:1	King's Indian Attack
+RNBQK..RPPPPPPBP.....NP............p.........n..ppp.pppprnbqkb.r	b	e7e6:1	King's Indian Attack
+RNBQK..RPPPPPPBP.....NP............p........pn..ppp..ppprnbqkb.r	w	e1g1:1	King's Indian Attack
+RNBQ.RK.PPPPPPBP.....NP............p........pn..ppp..ppprnbqkb.r	b	f8e7:1	King's Indian Attack
+RNBQ.RK.PPPPPPBP.....NP............p........pn..ppp.bppprnbqk..r	w	d2d3:1	King's Indian Attack
+RNBQ.RK.PPP.PPBP...P.NP............p........pn..ppp.bppprnbqk..r	b	e8g8:1	King's Indian Attack
+RNBQ.RK.PPP.PPBP...P.NP............p........pn..ppp.bppprnbq.rk.	w	b1d2:1	King's Indian Attack
+R.BQ.RK.PPPNPPBP...P.NP............p........pn..ppp.bppprnbq.rk.	b	c7c5:1	King's Indian Attack
+R.BQ.RK.PPPNPPBP...P.NP...........pp........pn..pp..bppprnbq.rk.	w	e2e4:1	King's Indian Attack
+R.BQ.RK.PPPN.PBP...P.NP.....P.....pp........pn..pp..bppprnbq.rk.	b	b8c6:1	King's Indian Attack
+R.BQ.RK.PPPN.PBP...P.NP.....P.....pp......n.pn..pp..bpppr.bq.rk.	w	f1e1:1	King's Indian Attack
+R.BQR.K.PPPN.PBP...P.NP.....P.....pp......n.pn..pp..bpppr.bq.rk.	b	b7b5:1	King's Indian Attack
+RNBQKBNRPPPPP.PP.............P..................pppppppprnbqkbnr	b	d7d5:1	Bird's Opening
+RNBQKBNRPPPPP.PP.............P.....p............ppp.pppprnbqkbnr	w	g1f3:1	Bird's Opening
+RNBQKB.RPPPPP.PP.....N.......P.....p............ppp.pppprnbqkbnr	b	g8f6:1	Bird's Opening
+RNBQKB.RPPPPP.PP.....N.......P.....p.........n..ppp.pppprnbqkb.r	w	e2e3:1	Bird's Opening
+RNBQKB.RPPPP..PP....PN.......P.....p.........n..ppp.pppprnbqkb.r	b	g7g6:1	Bird's Opening
+RNBQKB.RPPPP..PP....PN.......P.....p.........np.ppp.pp.prnbqkb.r	w	f1e2:1	Bird's Opening
+RNBQK..RPPPPB.PP....PN.......P.....p.........np.ppp.pp.prnbqkb.r	b	f8g7:1	Bird's Opening
+RNBQK..RPPPPB.PP....PN.......P.....p.........np.ppp.ppbprnbqk..r	w	e1g1:1	Bird's Opening
+RNBQ.RK.PPPPB.PP....PN.......P.....p.........np.ppp.ppbprnbqk..r	b	e8g8:1	Bird's Opening
+RNBQ.RK.PPPPB.PP....PN.......P.....p.........np.ppp.ppbprnbq.rk.	w	d2d3:1	Bird's Opening
+RNBQ.RK.PPP.B.PP...PPN.......P.....p.........np.ppp.ppbprnbq.rk.	b	c7c5:1	Bird's Opening
+RNBQ.RK.PPP.B.PP...PPN.......P....pp.........np.pp..ppbprnbq.rk.	w	d1e1:1	Bird's Opening
+RNB.QRK.PPP.B.PP...PPN.......P....pp.........np.pp..ppbprnbq.rk.	b	b8c6:1	Bird's Opening
+RNBQKBNRP.PPPPPP.P..............................pppppppprnbqkbnr	b	e7e5:1	Nimzo-Larsen Attack
+RNBQKBNRP.PPPPPP.P..................p...........pppp.ppprnbqkbnr	w	c1b2:1	Nimzo-Larsen Attack
+RN.QKBNRPBPPPPPP.P..................p...........pppp.ppprnbqkbnr	b	b8c6:1	Nimzo-Larsen Attack
+RN.QKBNRPBPPPPPP.P..................p.....n.....pppp.pppr.bqkbnr	w	e2e3:1	Nimzo-Larsen Attack
+RN.QKBNRPBPP.PPP.P..P...............p.....n.....pppp.pppr.bqkbnr	b	d7d5:1	Nimzo-Larsen Attack
+RN.QKBNRPBPP.PPP.P..P..............pp.....n.....ppp..pppr.bqkbnr	w	f1b5:1	Nimzo-Larsen Attack
+RN.QK.NRPBPP.PPP.P..P............B.pp.....n.....ppp..pppr.bqkbnr	b	f8d6:1	Nimzo-Larsen Attack
+RN.QK.NRPBPP.PPP.P..P............B.pp.....nb....ppp..pppr.bqk.nr	w	f2f4:1	Nimzo-Larsen Attack
+RN.QK.NRPBPP..PP.P..P........P...B.pp.....nb....ppp..pppr.bqk.nr	b	d8h4:1	Nimzo-Larsen Attack
+RN.QK.NRPBPP..PP.P..P........P.q.B.pp.....nb....ppp..pppr.b.k.nr	w	g2g3:1	Nimzo-Larsen Attack
+RN.QK.NRPBPP...P.P..P.P......P.q.B.pp.....nb....ppp..pppr.b.k.nr	b	h4e7:1	Nimzo-Larsen Attack
+RN.QK.NRPBPP...P.P..P.P......P...B.pp.....nb....ppp.qpppr.b.k.nr	w	g1f3:1	Nimzo-Larsen Attack
+RN.QK..RPBPP...P.P..PNP......P...B.pp.....nb....ppp.qpppr.b.k.nr	b	f7f6:1	Nimzo-Larsen Attack
+RN.QK..RPBPP...P.P..PNP......P...B.pp.....nb.p..ppp.q.ppr.b.k.nr	w	b5c6:1	Nimzo-Larsen Attack
+RN.QK..RPBPP...P.P..PNP......P.....pp.....Bb.p..ppp.q.ppr.b.k.nr	b	b7c6:1	Nimzo-Larsen Attack
+RN.QK..RPBPP...P.P..PNP......P.....pp.....pb.p..p.p.q.ppr.b.k.nr	w	e1g1:1	Nimzo-Larsen Attack
+RN.Q.RK.PBPP...P.P..PNP......P.....pp.....pb.p..p.p.q.ppr.b.k.nr	b	g8h6:1	Nimzo-Larsen Attack
+RNBQKB.RPPPPPPPP.....N.......................n..pppppppprnbqkb.r	w	g2g3:1	Zukertort Opening
+RNBQKB.RPPPPPP.P.....NP......................n..pppppppprnbqkb.r	b	g7g6:1	Zukertort Opening
+RNBQKB.RPPPPPP.P.....NP......................np.pppppp.prnbqkb.r	w	f1g2:1	Zukertort Opening
+RNBQK..RPPPPPPBP.....NP......................np.pppppp.prnbqkb.r	b	f8g7:1	Zukertort Opening
+RNBQK..RPPPPPPBP.....NP......................np.ppppppbprnbqk..r	w	e1g1:1	Zukertort Opening
+RNBQ.RK.PPPPPPBP.....NP......................np.ppppppbprnbqk..r	b	e8g8:1	Zukertort Opening
+RNBQ.RK.PPPPPPBP.....NP......................np.ppppppbprnbq.rk.	w	d2d3:1	Zukertort Opening
+RNBQ.RK.PPP.PPBP...P.NP......................np.ppppppbprnbq.rk.	b	d7d6:1	Zukertort Opening
+RNBQ.RK.PPP.PPBP...P.NP....................p.np.ppp.ppbprnbq.rk.	w	e2e4:1	Zukertort Opening
+RNBQ.RK.PPP..PBP...P.NP.....P..............p.np.ppp.ppbprnbq.rk.	b	b8c6:1	Zukertort Opening
+RNBQ.RK.PPP..PBP...P.NP.....P.............np.np.ppp.ppbpr.bq.rk.	w	b1d2:1	Zukertort Opening
+R.BQ.RK.PPPN.PBP...P.NP.....P.............np.np.ppp.ppbpr.bq.rk.	b	e7e5:1	Zukertort Opening
+R.BQ.RK.PPPN.PBP...P.NP.....P.......p.....np.np.ppp..pbpr.bq.rk.	w	c2c3:1	Zukertort Opening
+R.BQ.RK.PP.N.PBP..PP.NP.....P.......p.....np.np.ppp..pbpr.bq.rk.	b	a7a5:1	Zukertort Opening
+R.BQ.RK.PP.N.PBP..PP.NP.....P...p...p.....np.np..pp..pbpr.bq.rk.	w	f1e1:1	Zukertort Opening
+R.BQR.K.PP.N.PBP..PP.NP.....P...p...p.....np.np..pp..pbpr.bq.rk.	b	f8e8:1	Zukertort Opening
